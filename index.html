@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 국가대표 선발전 기록판</title>
+<meta name="claude:search" content="밀양에서 열리는 2027 배드민턴 국가대표 선발전의 비공식 기록판. 열면 코트별 라이브 스코어가 방송 중계 그래픽처럼 크게 나오고, 선수 이름을 검색하면 그 선수의 현재 경기, 지금까지 전적, 순위가 나온다. 날짜별 일정과 종목별 순위표, 리그 대진표도 있다. 붉은 빛 위에 반투명 유리판이 놓인 스포츠 앱 화면.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+/* 배치: 위에서 붉은 조명이 내려와 검은 바닥으로 꺼진다. 붉은 판은 진행 중인 경기에만 쓴다. 나머지는 어두운 카드. 한 화면, 왼쪽 정렬. */
+:root{color-scheme:dark;
+/* 색: 바탕 1, 글자 2, 빨강 2(+투명 2), 흰 유리 6단계, 어둠 2단계 */
+--bg:#0d0404;--slab:#160606;--ink:#edebe8;--dim:rgba(237,235,232,.76);--hi:#fff;
+--red:#d9231c;--hot:#ff5a4d;--hotline:rgba(255,90,77,.8);--r30:rgba(217,35,28,.3);--r55:rgba(217,35,28,.55);
+--w06:rgba(255,255,255,.06);--w10:rgba(255,255,255,.1);--w16:rgba(255,255,255,.16);--w24:rgba(255,255,255,.24);--w45:rgba(255,255,255,.45);--w85:rgba(255,255,255,.85);--b25:rgba(0,0,0,.13);--b35:rgba(0,0,0,.19);--b45:rgba(0,0,0,.27);--b60:rgba(0,0,0,.6);
+--d30:rgba(13,4,4,.32);--d55:rgba(13,4,4,.55);
+--line:var(--w16);--edge:var(--w24);--card:var(--glass);--glass:linear-gradient(135deg,var(--b45),var(--b25) 60%,var(--b35));
+--lift:inset 0 1px 0 rgba(255,255,255,.36),0 8px 20px rgba(0,0,0,.2);--blur:blur(7px) saturate(175%);
+/* 글자 크기 13·15·16·18·26·34, 굵기 500·700·900 / 간격 2·4·8·12·16·24·48 / 모서리 8·12·16·알약 */
+--kr:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif;--en:Anton,"Arial Narrow",var(--kr);
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;min-width:0}html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 var(--kr);overflow-x:clip;word-break:keep-all;position:relative;isolation:isolate;font-variant-numeric:tabular-nums}
+body::before{content:"";position:absolute;inset:0 0 auto;height:560px;z-index:-1;background:var(--grain),radial-gradient(58% 46% at 80% 34%,rgba(13,4,4,.62),transparent 72%),radial-gradient(46% 40% at 6% 62%,rgba(13,4,4,.55),transparent 70%),linear-gradient(180deg,#cf221b 0,#96170f 30%,#3a0a08 68%,var(--bg) 100%)}
+.w{max-width:560px;margin:auto;padding:0 16px}p{margin:0}a{color:inherit}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--hi);outline-offset:2px}[hidden]{display:none!important}
+.scroll{overflow-x:auto}.sw{position:relative}.sw::before,.sw::after{content:'';position:absolute;top:calc(50% + 6px);width:8px;height:8px;border-top:2px solid var(--hi);border-right:2px solid var(--hi);opacity:0;pointer-events:none;transition:opacity .2s;z-index:2;filter:drop-shadow(0 1px 2px rgba(0,0,0,.6))}.sw::after{right:12px;transform:translateY(-50%) rotate(45deg)}.sw::before{left:12px;transform:translateY(-50%) rotate(-135deg)}.sw.t::before,.sw.t::after{top:34px}.sw.r::after,.sw.l::before{opacity:.95}.sw.r::after{animation:nudge 1.6s ease-in-out infinite}@keyframes nudge{50%{right:7px}}@media(prefers-reduced-motion:reduce){.sw.r::after{animation:none}}.sw.r>*{-webkit-mask-image:linear-gradient(to left,transparent,#000 48px);mask-image:linear-gradient(to left,transparent,#000 48px)}.sw.l>*{-webkit-mask-image:linear-gradient(to right,transparent,#000 48px);mask-image:linear-gradient(to right,transparent,#000 48px)}.sw.l.r>*{-webkit-mask-image:linear-gradient(to right,transparent,#000 48px,#000 calc(100% - 48px),transparent);mask-image:linear-gradient(to right,transparent,#000 48px,#000 calc(100% - 48px),transparent)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+.top{padding-top:24px}
+h1{margin:0;font-weight:900;font-size:clamp(34px,10.6vw,46px);line-height:1.08;letter-spacing:-.02em}
+h1 span{display:inline-block;white-space:nowrap;font:400 min(8.3vw,48px)/1.12 var(--en);letter-spacing:.01em;text-transform:uppercase;color:var(--hi);opacity:1;text-shadow:none;filter:none}
+h1 span,h1 b{text-decoration:underline;text-decoration-thickness:.09em;text-underline-offset:.16em}h1 b{font-weight:900}
+.sub{margin-top:12px;font-weight:700;font-size:16px}
+.find{display:flex;align-items:center;gap:8px;margin-top:16px;height:48px;padding:0 16px;border-radius:999px;background:var(--d55);border:1px solid var(--w24)}
+.find svg{flex:none}.find input{flex:1;height:100%;background:none;border:0;outline:0;font-size:16px;font-weight:500}.find input::placeholder{color:var(--dim)}
+.find:focus-within{border-color:var(--hi)}
+.tabs{position:sticky;top:0;z-index:5;margin-top:8px;background:linear-gradient(var(--d30),var(--d30));backdrop-filter:blur(14px) brightness(.75);-webkit-backdrop-filter:blur(14px) brightness(.75)}
+</style>
+<div class="top w"><h1><span id="ttl">2027 National Team Trials</span></h1>
+<p class="sub">배드민턴 국가대표 선발전 - 12/21~12/28 밀양</p>
+<label class="find"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><input id="q" type="search" autocomplete="off" placeholder="선수 이름이나 소속 검색" aria-label="선수 검색"></label></div>
+<nav class="tabs" aria-label="화면"><div class="w"><div class="lg" id="nav" data-k="nav"></div></div></nav>
+<style>
+#relay{margin-top:12px}#relay .w>div{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;background:var(--ink);color:var(--slab);border-radius:16px;padding:12px 12px;font-size:15px;font-weight:500}#relay span{flex:1 1 200px}
+.go{background:var(--red);color:var(--ink);border:0;border-radius:999px;padding:0 16px;min-height:44px;font-weight:700}
+#up{margin-top:12px}#up .w>div{background:var(--card);border-radius:16px;padding:12px;font-size:15px}#up ol{margin:8px 0;padding-left:24px}#up a{color:var(--hot)}
+#up textarea{width:100%;height:110px;font-size:16px;background:var(--slab);border:1px solid var(--line);border-radius:12px;padding:12px;margin:4px 0 8px}
+.demo{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin-top:12px;background:var(--ink);color:var(--slab);border-radius:16px;padding:12px 12px;font-size:15px;font-weight:700}.demo span{flex:1 1 180px}
+.sh{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:24px 2px 8px;font-size:15px;font-weight:700}.sh span{color:var(--dim);font-weight:500;font-size:15px}
+.list{display:grid;gap:8px}.note{color:var(--dim);font-size:15px;margin:8px 2px 0}.note a{color:var(--ink)}
+.lc{position:relative;overflow:hidden;background:var(--red);color:var(--ink);border-radius:16px;padding:12px 12px}
+.lh{display:flex;justify-content:space-between;gap:8px;font-weight:700;font-size:15px}
+.lh i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--hi);margin-right:8px;animation:bl 1.4s steps(2) infinite}@keyframes bl{50%{opacity:.25}}
+.lr{display:grid;grid-template-columns:minmax(0,1fr) auto auto minmax(0,1fr);gap:8px;align-items:center;margin:12px 0 8px}
+.nm{font-weight:700;font-size:16px;line-height:1.25}.nm.r{text-align:right}
+.pt{position:relative;display:grid;place-items:center;min-width:68px;height:74px;padding:0 8px;border-radius:8px;background:var(--slab);color:var(--ink);font:400 54px/1 var(--en)}
+.lf{display:flex;justify-content:center;flex-wrap:wrap;gap:4px 12px;font-size:15px;font-weight:500}.lf b{font-weight:900}
+.lc.end{background:var(--card)}.lc.end .pt{height:54px;min-width:54px;font-size:34px;background:none}
+.g9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
+.ct{position:relative;display:grid;grid-template-rows:auto 1fr 1fr;gap:4px;min-height:124px;padding:6px 3px 3px;border-radius:12px;background:var(--card)}
+.ct p{padding:0 2px 0 3px;display:flex;align-items:baseline;gap:3px;font-size:13px;font-weight:700;white-space:nowrap}.ct p b{font:400 13px/1.4 var(--en)}.ct p small{font-size:13px;font-weight:500;color:var(--dim)}.ct p span{margin-left:auto;color:var(--dim);font:400 13px/1.4 var(--en)}
+.ct div{display:flex;align-items:center;gap:2px;padding:5px 6px 5px 7px;border-radius:8px;background:var(--w06);outline:2px solid transparent;outline-offset:-1px}.ct.live div{background:var(--d30)}.ct div.on{outline-color:var(--hot)}.ct .n{flex:1;font-size:13px;font-weight:700;line-height:1.2}.ct i{font:400 13px/1 var(--en);min-width:0;text-align:right;opacity:.8}.ct i+i{margin-left:2px}
+.ct em{font:400 28px/1.15 var(--en);min-width:24px;text-align:right}
+.ct.live{background:var(--red);color:var(--ink)}.ct.live p span{color:var(--ink)}
+.on.hit{animation:hit 1.4s ease-out both}.pt.on{outline:3px solid var(--hot)}
+@keyframes hit{0%,30%{box-shadow:0 0 16px 5px rgba(255,90,77,.95)}100%{box-shadow:0 0 0 0 rgba(255,90,77,0)}}
+.ct.none{background:none;border:1px dashed var(--line);color:var(--dim)}
+.mc{background:var(--card);border-radius:16px;padding:8px 12px 12px}
+.mk{text-align:center;color:var(--dim);font-size:13px;font-weight:500}
+.mr{display:grid;grid-template-columns:minmax(0,1fr) 30px minmax(58px,auto) 30px minmax(0,1fr);align-items:center;gap:4px}
+button.nm{background:none;border:0;padding:8px 0;min-height:44px;text-align:left;font-size:16px}button.nm.r{text-align:right}
+.sc{font:400 34px/1 var(--en);text-align:center}.mid{text-align:center;font-weight:700;font-size:15px}
+.lose{color:var(--w45)}
+.ms{text-align:center;color:var(--dim);font-size:13px;font-weight:500;word-spacing:6px}
+.seg{display:flex;gap:4px;overflow-x:auto;background:var(--d55);border-radius:999px;padding:4px;margin-top:12px}
+.seg>*{flex:1 0 auto;min-height:44px;padding:0 12px;display:grid;place-items:center;border-radius:999px;border:1.5px solid transparent;background:none;text-decoration:none;font-weight:700;font-size:15px;color:var(--dim)}
+.seg [aria-current],.seg [aria-pressed=true]{border-color:var(--hot);color:var(--hot);background:var(--r30)}
+h2{font-size:26px;font-weight:900;letter-spacing:-.02em;line-height:1.2;margin:24px 2px 2px}h3{font-size:16px;font-weight:700;margin:24px 2px 8px}
+.tb{background:var(--card);border-radius:16px;padding:2px 12px 8px}table{border-collapse:collapse;width:100%}
+.st th{font-size:13px;color:var(--dim);font-weight:500;text-align:right;padding:12px 4px 8px}.st th:nth-child(2){text-align:left}
+.st td{border-top:1px solid var(--line);height:54px;padding:0 4px;text-align:right;font-weight:500}
+.st td:first-child{width:30px;text-align:center;font-weight:700}.mv{display:block;font-style:normal;font-size:13px;font-weight:700;line-height:1;letter-spacing:-.04em;white-space:nowrap}.mv.up{color:var(--hot)}.mv.dn{color:#7fb2ff}.st .in td:first-child{box-shadow:inset 3px 0 var(--hot)}.st .in td{background:var(--w10)}.st tr.in:first-child td:first-child{border-top-left-radius:8px}.st tr.in:first-child td:last-child{border-top-right-radius:8px}.st tr.in:has(+tr:not(.in)) td:first-child,.st tr.in:last-child td:first-child{border-bottom-left-radius:8px}.st tr.in:has(+tr:not(.in)) td:last-child,.st tr.in:last-child td:last-child{border-bottom-right-radius:8px}
+.st td:nth-child(2){text-align:left}.st:not(.ad) td:nth-child(4){color:var(--hot);font-weight:900;font-size:18px}
+.st:not(.ad) th:nth-child(n+3),.st:not(.ad) td:nth-child(n+3){width:26px;padding-left:0;padding-right:0;text-align:center;font-variant-numeric:tabular-nums}.st:not(.ad) th:last-child,.st:not(.ad) td:last-child{width:38px}.st:not(.ad) .mvc{width:38px;text-align:center}.st:not(.ad) td:first-child,.st:not(.ad) th:first-child{width:26px;padding-left:0;padding-right:0}
+.st button{background:none;border:0;width:100%;min-height:44px;padding:4px 0;text-align:left;font-weight:700;line-height:1.3}.st small{display:block;font-weight:500;font-size:13px;color:var(--dim)}
+.x{width:100%;table-layout:fixed;--c:calc((min(100vw,560px) - 32px)*.79/var(--n));font-size:clamp(9px,calc(var(--c)*.56),14px)}.x th,.x td{border:1px solid var(--line);text-align:center;height:clamp(26px,calc(var(--c)*1.25),42px);padding:0;font-weight:700;overflow:hidden;letter-spacing:-.03em}
+.x th{color:var(--dim);font-weight:500}.x th:first-child{width:21%;text-align:left;padding:0 2px 0 3px;color:var(--ink);line-height:1.15}.x th:first-child i{float:left;min-width:1.3em;color:var(--dim)}.x th:first-child span{display:block;overflow:hidden}
+.x .w1{background:var(--red);color:var(--ink)}.x .l1{background:rgba(64,124,255,.5);color:var(--ink)}.x .n1{color:var(--w45);font-weight:500}.x .z{background:var(--line)}
+.pp{padding-top:12px}.pp .cl{float:right;background:var(--card);border:0;border-radius:999px;min-height:44px;padding:0 16px;font-weight:700}
+.pp h2{font-size:34px;margin:4px 0 0}.pp .org{color:var(--dim);font-weight:500}
+.hl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin-top:12px;padding:12px 16px;border-radius:16px;background:var(--slab);border:2px solid var(--ink);box-shadow:0 0 0 6px var(--w10)}
+.hl em{font:400 34px/1 var(--en);font-style:normal}.hl em small{font:700 16px var(--kr);margin-left:2px}.hl div{font-weight:700;line-height:1.3}.hl div small{display:block;color:var(--dim);font-weight:500;font-size:13px}
+.hl strong{font-size:18px;font-weight:900;text-align:right;line-height:1.25}.hl strong small{display:block;color:var(--dim);font-weight:500;font-size:13px}.hl strong .wr{color:var(--ink);font-weight:700;font-size:15px}
+.res{display:grid;gap:8px;margin-top:12px}.res button{display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;padding:8px 12px;border:0;border-radius:16px;background:var(--card);text-align:left;font-weight:700}.res small{color:var(--dim);font-weight:500;font-size:13px;text-align:right}
+.foot{margin-top:48px;padding:24px 0 48px;border-top:1px solid var(--line);color:var(--dim);font-size:13px}.foot p+p{margin-top:8px}.foot a{color:var(--ink)}
+.more{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.more.one{grid-template-columns:1fr}.foot .about{margin:24px 2px 12px;font-size:13.5px;line-height:1.2;text-align:center;word-break:keep-all}.more a{display:grid;place-items:center;min-height:48px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px;color:var(--ink);background:var(--glass);border:1px solid var(--edge);box-shadow:var(--lift)}
+.st.ad td:nth-child(3){color:inherit;font-weight:500;font-size:16px}.st.ad td:last-child{font-weight:900}
+.af{display:flex;gap:8px;margin-top:12px}.edb{padding:16px;display:grid;gap:12px}.edb label{display:grid;gap:4px;font-size:13px;color:var(--dim)}.edb select,.eds input{width:100%;height:48px;padding:0 12px;border-radius:12px;border:1px solid var(--edge);background:var(--d55);color:var(--ink);font:inherit;font-size:16px}.eds{display:grid;grid-template-columns:minmax(0,1fr) 48px minmax(0,1fr);gap:8px;align-items:center;text-align:center}.eds b{font-size:15px;line-height:1.2}.eds span{font-size:13px;color:var(--dim)}.eds input{text-align:center;font-weight:700;font-size:18px}.edr{display:flex;gap:8px;flex-wrap:wrap}.edb .note{margin:0}.bad{color:var(--hot)}.af input{flex:1;height:48px;padding:0 16px;border-radius:999px;border:1px solid var(--edge);background:var(--d55);font-size:16px}
+.desc{margin:4px 2px 0;font-size:13.5px;line-height:1.2;letter-spacing:-.03em;color:var(--dim);transform:scaleX(.95);transform-origin:left top;width:105.2%}
+.kv{display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;margin:0;padding:12px 4px}.kv dt{color:var(--dim);font-size:15px}.kv dd{margin:0;font-weight:700}.ul{margin:0;padding:12px 4px 12px 24px;display:grid;gap:8px}.ul b{font-weight:900}
+.ent{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px;padding:4px}.ent button{background:none;border:0;min-height:44px;padding:4px 0;text-align:left;font-weight:700;line-height:1.3}.ent small{display:block;color:var(--dim);font-weight:500;font-size:13px}
+.tt{width:auto;font-size:13px}.tt th,.tt td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top;white-space:nowrap}.tt th{color:var(--dim);font-weight:500}.tt b,.tt span{display:block}.tt span{color:var(--dim)}.tt em{font:400 18px/1.3 var(--en);color:var(--hot)}
+.foot button{background:none;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 16px;margin-top:12px;color:var(--ink);font-weight:700;font-size:15px}
+</style>
+
+<section id="up" hidden><div class="w"><div><b>협회 일정표를 붙여넣으면 랭킹과 전적이 다시 계산됩니다</b>
+<ol><li><a href="https://bka.kr/back/gamemaker/report/view/view_tt.asp?ev_serial=3002351&ev_serial_2=&ev_serial_3=&ev_serial_4=" target="_blank" rel="noopener">협회 경기일정표</a>를 열고 날짜를 골라 ‘경기일정보기’를 누릅니다.</li><li>표 전체를 선택해 복사합니다.</li><li>아래에 붙여넣고 저장합니다. 편집 권한이 있는 사람만 저장할 수 있습니다.</li></ol>
+<label for="paste" class="mut">복사한 일정표</label><textarea id="paste"></textarea><button class="go" id="save">저장하고 모두에게 반영</button> <span id="msg" role="status"></span></div></div></section>
+
+<style>
+/* 유리 질감: 화면 전체에 붉은 빛이 고정으로 깔리고, 모든 판은 반투명 유리. 진행 중인 코트만 붉은 유리(30%). */
+
+body::before{position:fixed;inset:0;height:auto;background:var(--grain),radial-gradient(75% 42% at 88% 6%,#e42a20,transparent 72%),radial-gradient(60% 38% at -5% 34%,#a81b14,transparent 70%),radial-gradient(70% 45% at 95% 78%,#7a120e,transparent 72%),radial-gradient(60% 40% at 10% 100%,#5a0d0a,transparent 70%),linear-gradient(180deg,#8f1610 0,#2c0807 50%,#120505 100%)}
+.mc,.ct,.tb,.lc,.lc.end,.hl,.find,.seg,.res button,.pp .cl,.foot button,.demo,#relay .w>div,#up .w>div{background:var(--glass);border:1px solid var(--edge);box-shadow:var(--lift)}
+.ct,.tb,.lc,.hl,.find,.seg,.demo,#relay .w>div,#up .w>div{-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.ct.live,.lc{background:var(--r30);border-color:var(--hotline);color:var(--ink)}
+.lc.end{background:var(--glass);border-color:var(--edge)}
+.g9.fit{grid-template-rows:repeat(3,minmax(0,1fr))}.g9.fit .ct{min-height:0}.g9.tight .ct{padding:4px 3px 3px;gap:3px}.g9.tight .ct div{padding:2px 6px 2px 7px}.g9.tight .ct em{font-size:26px;line-height:1.1}.g9 .ct div.g3{padding-left:4px;padding-right:3px}
+@media (max-height:780px){.top{padding-top:12px}.sub{margin-top:8px;font-size:15px}.find{height:44px;margin-top:12px}#app>.sh:first-child{margin-top:12px}}
+.peek{margin-top:12px}.peek i{display:inline-block;width:9px;height:9px;margin:0 2px 4px 4px;border:solid var(--ink);border-width:0 2.5px 2.5px 0;transform:rotate(45deg);animation:bob 1.3s ease-in-out infinite}@keyframes bob{50%{transform:translateY(4px) rotate(45deg)}}
+.ct.none{background:none;border:1px dashed var(--edge);box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+.ct div{background:var(--b25)}.ct.live div{background:var(--d30)}.ct.live div.on{background:var(--r55)}
+.pt{background:var(--d55);border:1px solid var(--edge)}.lc.end .pt{border:0}
+.hl{border:1.5px solid var(--w85);box-shadow:var(--lift),0 0 0 6px var(--w06)}
+.demo,#relay .w>div{color:var(--ink)}
+.tabs{background:var(--d30);border-bottom:1px solid var(--edge);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur)}
+.seg [aria-current],.seg [aria-pressed=true]{background:var(--r30);border-color:var(--hotline);color:var(--ink)}
+.x .w1{background:var(--r55)}
+.foot{border-top-color:var(--edge);position:relative;isolation:isolate;overflow:hidden;padding-bottom:0;background:linear-gradient(to bottom,transparent 0,rgba(74,6,6,.5) 55%,rgba(60,3,3,.7) 100%)}.shut{position:relative;z-index:-1;height:min(64vw,400px);max-width:720px;margin:-110px auto 0;background:url(foot.jpg) center bottom/cover no-repeat;-webkit-mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.35) 30%,#000 68%);mask-image:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.35) 30%,#000 68%)}@media(min-width:721px){.shut{-webkit-mask-image:radial-gradient(ellipse 62% 100% at 50% 100%,#000 45%,transparent 100%);mask-image:radial-gradient(ellipse 62% 100% at 50% 100%,#000 45%,transparent 100%)}}
+</style>
+<style>
+/* 움직이는 유리 렌즈: 선택 표시가 탭 사이를 미끄러지고, 누르면 커지며 손가락을 따라온다 */
+.tabs{position:sticky;top:8px;margin-top:12px;background:none;border:0;-webkit-backdrop-filter:none;backdrop-filter:none}
+.lg{position:relative;display:flex;padding:4px;margin-top:12px;border-radius:999px;background:linear-gradient(135deg,var(--b45),var(--b25));border:1px solid var(--edge);box-shadow:var(--lift);-webkit-backdrop-filter:blur(18px) saturate(175%);backdrop-filter:blur(18px) saturate(175%);touch-action:pan-y;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+.tabs .lg{margin-top:0}
+.lg>a,.lg>button{position:relative;z-index:1;flex:1 1 0;min-height:44px;padding:0 4px;display:grid;place-items:center;border:0;background:none;border-radius:999px;text-decoration:none;font-weight:700;font-size:16px;color:var(--dim);transition:color .25s}
+.lg>.sel{color:var(--ink);font-weight:900}
+.lens{position:absolute;left:0;top:4px;bottom:4px;width:0;border-radius:999px;pointer-events:none;background:linear-gradient(180deg,rgba(0,0,0,.29),rgba(0,0,0,.4) 55%,rgba(0,0,0,.35));border:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 4px 10px rgba(0,0,0,.18);-webkit-backdrop-filter:blur(1px) saturate(170%);backdrop-filter:blur(1px) saturate(170%);transition:transform .5s cubic-bezier(.3,1.4,.5,1),width .5s cubic-bezier(.3,1.4,.5,1),top .22s,bottom .22s,box-shadow .22s}
+.lg.press .lens{top:1px;bottom:1px}
+.lg.drag .lens{top:-4px;bottom:-4px;transition:top .2s,bottom .2s,box-shadow .2s;box-shadow:inset 0 1px 0 var(--w85),inset 4px 0 7px rgba(255,90,80,.5),inset -4px 0 7px rgba(90,170,255,.5),0 10px 24px rgba(0,0,0,.4)}
+</style>
+<style>
+
+.gate{position:fixed;inset:0;z-index:20;background:var(--grain),radial-gradient(75% 42% at 88% 6%,#e42a20,transparent 72%),radial-gradient(60% 38% at -5% 34%,#a81b14,transparent 70%),radial-gradient(70% 45% at 95% 78%,#7a120e,transparent 72%),radial-gradient(60% 40% at 10% 100%,#5a0d0a,transparent 70%),linear-gradient(180deg,#8f1610 0,#2c0807 50%,#120505 100%);display:flex;justify-content:center}
+.gw{width:100%;max-width:560px;display:flex;flex-direction:column;padding:max(16px,env(safe-area-inset-top)) 0 max(12px,env(safe-area-inset-bottom));min-height:0}
+.gh{display:flex;align-items:center;gap:8px;padding:0 16px;min-height:44px}
+.gh button{width:44px;height:44px;margin-left:-12px;border:0;background:none;position:relative;flex:none}
+.gh button::before{content:'';position:absolute;left:18px;top:16px;width:10px;height:10px;border-left:2px solid var(--hi);border-bottom:2px solid var(--hi);transform:rotate(45deg)}
+.gj{flex:1;display:flex;gap:8px;margin:0;padding:0;list-style:none}
+.gj li{flex:1;font-size:13px;color:var(--w45);padding-top:10px;position:relative;white-space:nowrap}
+.gj li::before{content:'';position:absolute;left:0;right:0;top:0;height:4px;border-radius:999px;background:var(--w16)}
+.gj li.ok{color:var(--dim)}.gj li.ok::before{background:var(--w85)}
+.gj li.on{color:var(--hi);font-weight:700}.gj li.on::before{background:var(--hot)}
+.gv{flex:1;min-height:0;overflow:hidden}
+.gs{display:flex;height:100%;transition:transform .38s cubic-bezier(.2,.8,.2,1)}
+.gs section{flex:0 0 100%;min-width:0;overflow-y:auto;padding:24px 16px 16px;display:flex;flex-direction:column}
+.gs h2{margin:0 0 4px;font-size:26px;line-height:1.25}
+.gs p{margin:0;color:var(--dim);font-size:15px}
+.go1,.go2,.go3{display:grid;gap:8px;margin-top:24px}
+.go2{grid-template-columns:repeat(2,minmax(0,1fr))}.go3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.gs button{min-height:56px;border-radius:16px;border:1px solid var(--edge);background:var(--b35);color:var(--ink);font:inherit;font-size:18px;font-weight:700;padding:4px 8px;line-height:1.25}
+.go2 button,.go3 button{min-height:48px;font-size:15px;border-radius:12px}
+.gc{display:flex;gap:8px;margin-top:24px}.gc button{flex:1;min-height:44px;font-size:15px;border-radius:999px}
+.gc button[aria-pressed=true]{background:var(--red);border-color:var(--hot)}
+.gc+.go2,.gc+.go3{margin-top:12px}.gc2{margin-top:8px}.cas button{white-space:nowrap;overflow:hidden;padding:4px 6px;animation:cas .32s cubic-bezier(.2,.8,.2,1) both}@keyframes cas{from{opacity:0;transform:translateY(-10px) scale(.96)}}@media(prefers-reduced-motion:reduce){.cas button{animation:none}}
+.gs input{width:100%;height:56px;margin-top:24px;padding:0 16px;border-radius:16px;border:1px solid var(--edge);background:var(--d55);color:var(--ink);font:inherit;font-size:18px}
+.gl{display:grid;gap:8px;margin-top:12px}
+.gl button{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;text-align:left;padding:8px 16px;align-items:center}
+.gl button small{grid-column:1;font-size:13px;font-weight:500;color:var(--dim)}.gl button i{grid-column:2;grid-row:1/3;font-style:normal;font-size:13px;font-weight:500;color:var(--dim)}
+.gn{margin:0;padding:8px 16px 0;font-size:13px;color:var(--dim);text-align:center}
+@media(prefers-reduced-motion:reduce){.gs{transition:none}}
+.fv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;width:100%;margin-top:16px;padding:12px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.26);background:rgba(0,0,0,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);-webkit-backdrop-filter:blur(7px) saturate(175%);backdrop-filter:blur(7px) saturate(175%);color:var(--ink);text-align:left;cursor:pointer}
+.fv span{font-size:13px;color:var(--dim)}.fv b{grid-column:1;font-size:18px;line-height:1.25}.fv b small{font-size:13px;font-weight:500;color:var(--dim);margin-left:6px}
+.fv em{grid-column:2;grid-row:1/4;font:400 34px/1 var(--en);font-style:normal;text-align:right}.fv em small{font:700 13px var(--kr);margin-left:2px}
+.fv u{grid-column:1;text-decoration:none;font-size:15px;color:var(--dim);margin-top:4px}.fv u b{font-size:15px;color:var(--hot)}
+.fvc{display:inline-grid;place-items:center;width:28px;height:28px;margin-right:8px;padding:0;border-radius:999px;border:1px solid var(--w24);background:rgba(0,0,0,.1);color:var(--ink);vertical-align:middle;position:relative}.fvc::after{content:'';position:absolute;inset:-8px}
+</style>
+<div class="gate" id="gate" hidden role="dialog" aria-modal="true" aria-label="입장 질문"><div class="gw"><div class="gh"><button id="gb" aria-label="이전 단계" hidden></button><ol class="gj" id="gj"></ol></div><div class="gv"><div class="gs" id="gs"><section></section><section></section><section></section></div></div></div></div>
+<main class="w" id="app"></main>
+<div class="foot"><div class="w"><div class="more"><a href="#info">대회 요강</a><a href="#draw">대진표</a><a href="#sheet">일정표</a></div><p class="about">국가대표 선발전에 출전하는 선수들의 편의와 선발전을 궁금해하는 동호인들을 위해 만든, 수익을 내지 않는 단발성 비공식 앱입니다.<br>최종 랭킹과 선발은 협회 홈페이지를 참고해 주세요.</p><div class="more one"><a href="https://www.koreabadminton.org/" target="_blank" rel="noopener">대한배드민턴협회 홈페이지</a></div><p style="text-align:center;margin-top:16px"><a href="#admin" style="display:inline-grid;place-items:center;min-height:44px;padding:0 16px;color:var(--dim)">관리자</a></p>
+<div hidden><p id="stamp"></p><p id="diag"></p><button id="demo"></button><button id="openup"></button></div></div><div class="shut" aria-hidden="true"></div></div>
+<script>
+(()=>{const CFG={apiKey:"AIzaSyCrApP2JlSiLN1RWn8F7WyZGMTqOr7waJk",authDomain:"kor2027.firebaseapp.com",databaseURL:"https://kor2027-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"kor2027",appId:"1:869734236267:web:d4685d20fe0394e084f12e"},V='https://www.gstatic.com/firebasejs/10.14.1/';let p=null;
+const open=()=>p||(p=Promise.all([import(V+'firebase-app.js'),import(V+'firebase-database.js'),import(V+'firebase-auth.js')]).then(([a,d,A])=>{const app=a.initializeApp(CFG);return{d,A,r:d.getDatabase(app),au:A.getAuth(app)}}));
+const conv=(k,v)=>{if(!v||typeof v.j!=='string')return null;let o;try{o=JSON.parse(v.j)}catch(e){return null}return k==='live'?{c:o,at:v.at||0}:k==='edit'?{m:o.m||{},wd:o.wd||null,at:v.at||0}:{m:o,at:v.at||0}};
+const no=()=>Promise.reject(Error('read-only'));
+window.kbtLogin=async()=>{const{d,A,r,au}=await open();if(!au.currentUser)await A.signInWithPopup(au,new A.GoogleAuthProvider());try{await d.set(d.ref(r,'pub/admin'),{at:Date.now()})}catch(e){await A.signOut(au).catch(()=>{});throw Error('no-admin')}};
+window.claude={use:async n=>{if(n!=='db')return null;const{d,r}=await open();return{collection:()=>({get:no}),doc:path=>{const[c,k]=path.split('/');return{
+ set:v=>c==='state'&&k==='edit'?d.set(d.ref(r,'pub/edit'),{j:JSON.stringify({m:v.m||{},wd:v.wd||null}),at:v.at||Date.now()}):no(),get:async()=>({exists:false,data:()=>null}),
+ onSnapshot:(cb,er)=>{if(c!=='state')return;d.onValue(d.ref(r,'pub/'+k),s=>{const v=conv(k,s.val());cb({exists:!!v,data:()=>v,metadata:{fromCache:false}})},e=>er&&er(e))}}}}}};})();
+</script>
+<script>
+{
+const BASE={"여복-1-2": "12-21|10:00|1|2|0|15:10,15:9|",
+"여복-3-6": "12-21|10:00|2|0|2|3:15,11:15|",
+"여복-4-13": "12-21|10:00|3|0|2|9:15,10:15|",
+"여복-7-15": "12-21|10:00|4|2|1|15:13,6:15,15:4|",
+"여복-8-12": "12-21|10:00|5|2|1|15:8,12:15,15:8|",
+"여복-9-11": "12-21|10:00|6|2|1|19:17,3:15,17:15|",
+"여복-10-14": "12-21|10:00|7|0|2|10:15,11:15|",
+"남복-2-10": "12-21|10:00|8|2|1|12:15,15:9,15:10|",
+"남복-1-3": "12-21|10:00|9|2|1|15:13,12:15,15:12|",
+"남복-5-8": "12-21|10:35|1|0|2|11:15,11:15|",
+"남복-6-9": "12-21|10:35|2|2|0|15:10,15:10|",
+"남복-4-13": "12-21|10:35|3|2|0|19:17,15:7|",
+"남복-7-12": "12-21|10:35|4|2|0|15:10,15:10|w",
+"혼복-1-2": "12-21|10:35|5|0|2|10:15,12:15|",
+"혼복-6-8": "12-21|10:35|6|2|0|15:9,15:9|",
+"혼복-3-4": "12-21|10:35|7|2|0|15:10,15:11|",
+"혼복-5-9": "12-21|10:35|8|2|1|7:15,16:14,15:11|",
+"혼복-7-10": "12-21|10:35|9|2|0|15:10,15:11|",
+"남단A-2-12": "12-21|11:10|1|1|2|11:15,15:10,8:15|",
+"남단A-3-9": "12-21|11:10|2|2|0|15:9,15:10|",
+"남단A-1-6": "12-21|11:10|3|2|0|15:12,18:16|",
+"남단A-5-7": "12-21|11:10|4|2|1|8:15,15:13,15:12|",
+"남단A-8-11": "12-21|11:10|5|1|2|5:15,15:11,6:15|",
+"남단A-4-10": "12-21|11:10|6|0|2|10:15,12:15|",
+"남단B-1-7": "12-21|11:10|7|2|0|15:12,15:7|",
+"남단B-2-8": "12-21|11:10|8|2|0|15:11,16:14|",
+"남단B-3-6": "12-21|11:10|9|2|0|15:12,15:12|",
+"남단B-5-10": "12-21|11:45|1|1|2|15:10,13:15,9:15|",
+"남단B-9-12": "12-21|11:45|2|2|0|15:12,15:13|",
+"남단B-4-11": "12-21|11:45|3|2|0|15:10,15:10|",
+"여단A-1-11": "12-21|11:45|4|2|1|10:15,15:7,18:16|",
+"여단A-3-5": "12-21|11:45|5|1|2|15:11,9:15,13:15|",
+"여단A-6-7": "12-21|11:45|6|0|2|2:15,11:15|",
+"여단A-8-10": "12-21|11:45|7|2|0|15:10,15:7|",
+"여단A-4-9": "12-21|11:45|8|2|1|15:7,8:15,15:12|",
+"여단B-7-10": "12-21|11:45|9|0|2|12:15,12:15|",
+"여단B-5-6": "12-21|12:20|1|2|0|15:11,15:4|",
+"여단B-1-4": "12-21|12:20|2|0|2|12:15,11:15|w",
+"여단B-2-9": "12-21|12:20|3|2|0|15:13,15:9|",
+"여단B-8-11": "12-21|12:20|4|0|2|13:15,6:15|",
+"여복-1-4": "12-21|15:15|1|1|2|12:15,15:6,12:15|",
+"여복-2-3": "12-21|15:15|2|1|2|15:13,5:15,12:15|",
+"여복-5-12": "12-21|15:15|3|2|0|15:8,15:9|",
+"여복-7-8": "12-21|15:15|4|2|0|15:12,15:6|",
+"여복-9-10": "12-21|15:15|5|2|0|15:7,15:9|",
+"여복-11-14": "12-21|15:15|6|1|2|15:11,13:15,8:15|",
+"여복-13-15": "12-21|15:15|7|0|2|7:15,8:15|",
+"남복-2-7": "12-21|15:15|8|0|2|6:15,9:15|w",
+"남복-1-8": "12-21|15:15|9|1|2|15:10,15:17,13:15|",
+"남복-6-13": "12-21|15:50|1|1|2|17:15,8:15,8:15|",
+"남복-3-9": "12-21|15:50|2|0|2|9:15,17:19|",
+"남복-5-10": "12-21|15:50|3|2|0|15:9,15:9|",
+"남복-11-12": "12-21|15:50|4|2|0|15:13,15:11|",
+"혼복-1-6": "12-21|15:50|5|1|2|10:15,15:12,16:18|",
+"혼복-2-3": "12-21|15:50|6|2|0|15:6,15:10|",
+"혼복-8-9": "12-21|15:50|7|0|2|2:15,9:15|",
+"혼복-4-10": "12-21|15:50|8|2|1|15:9,11:15,15:12|",
+"혼복-5-7": "12-21|15:50|9|2|0|15:13,15:12|",
+"남단A-6-8": "12-21|16:25|1|1|2|10:15,15:10,12:15|",
+"남단A-3-10": "12-21|16:25|2|0|2|8:15,15:17|",
+"남단A-4-5": "12-21|16:25|3|2|1|9:15,16:14,15:13|",
+"남단A-9-11": "12-21|16:25|4|0|2|7:15,13:15|",
+"남단A-1-12": "12-21|16:25|5|0|2|8:15,12:15|",
+"남단A-2-7": "12-21|16:25|6|1|2|11:15,15:12,12:15|",
+"남단B-4-5": "12-21|16:25|7|1|2|8:15,15:10,9:15|",
+"남단B-7-9": "12-21|16:25|8|2|1|14:16,15:9,15:13|",
+"남단B-6-11": "12-21|16:25|9|2|0|15:11,15:10|",
+"남단B-1-8": "12-21|17:00|1|2|1|15:9,10:15,15:7|",
+"남단B-2-3": "12-21|17:00|2|1|2|15:13,12:15,13:15|",
+"남단B-10-12": "12-21|17:00|3|2|0|15:12,15:6|",
+"여단A-2-3": "12-21|17:00|4|2|1|10:15,15:13,15:13|",
+"여단A-6-11": "12-21|17:00|5|0|2|10:14,14:16|",
+"여단A-5-10": "12-21|17:00|6|2|1|9:15,15:13,15:13|",
+"여단A-4-7": "12-21|17:00|7|2|0|15:13,15:11|",
+"여단A-8-9": "12-21|17:00|8|1|2|15:8,8:15,10:15|",
+"여단B-5-10": "12-21|17:00|9|2|1|15:10,11:15,15:11|",
+"여단B-6-7": "12-21|17:35|1|1|2|15:13,10:15,17:19|",
+"여단B-2-3": "12-21|17:35|2|1|2|16:14,7:15,9:15|",
+"여단B-4-8": "12-21|17:35|3|2|0|16:14,15:6|w",
+"여단B-9-11": "12-21|17:35|4|0|2|10:15,12:15|",
+"여복-1-3": "12-22|10:00|1|0|2|10:15,10:15|",
+"여복-2-5": "12-22|10:00|2|1|2|9:15,15:7,11:15|",
+"여복-6-7": "12-22|10:00|3|2|0|15:10,15:9|",
+"여복-8-11": "12-22|10:00|4|1|2|15:10,5:15,14:16|",
+"여복-9-14": "12-22|10:00|5|2|0|15:13,15:8|",
+"여복-10-13": "12-22|10:00|6|1|2|10:15,15:3,10:15|",
+"여복-12-15": "12-22|10:00|7|2|1|15:7,14:16,15:7|",
+"남복-7-10": "12-22|10:00|8|2|0||w",
+"남복-3-8": "12-22|10:00|9|0|2|13:15,11:15|",
+"남복-6-12": "12-22|10:35|1|2|0|15:4,15:6|",
+"남복-1-4": "12-22|10:35|2|0|2|11:15,12:15|",
+"남복-9-11": "12-22|10:35|3|2|1|8:15,15:12,15:12|",
+"남복-5-13": "12-22|10:35|4|0|2|8:15,11:15|",
+"혼복-1-3": "12-22|10:35|5|2|1|12:15,15:11,16:14|",
+"혼복-6-9": "12-22|10:35|6|0|2|10:15,9:15|",
+"혼복-2-10": "12-22|10:35|7|1|2|6:15,15:5,15:17|",
+"혼복-7-8": "12-22|10:35|8|2|0|15:11,15:8|",
+"혼복-4-5": "12-22|10:35|9|0|2|9:15,11:15|",
+"남단A-1-7": "12-22|11:10|1|2|1|12:15,16:14,15:10|",
+"남단A-2-4": "12-22|11:10|2|0|2|11:15,6:15|",
+"남단A-10-11": "12-22|11:10|3|2|1|15:12,6:15,18:16|",
+"남단A-6-12": "12-22|11:10|4|1|2|15:11,10:15,5:15|",
+"남단A-8-9": "12-22|11:10|5|1|2|8:15,15:9,4:15|",
+"남단A-3-5": "12-22|11:10|6|1|2|6:15,15:13,10:15|",
+"남단B-7-10": "12-22|11:10|7|2|0|15:7,15:7|",
+"남단B-3-5": "12-22|11:10|8|2|1|15:10,13:15,15:6|",
+"남단B-8-12": "12-22|11:10|9|1|2|15:13,8:15,13:15|",
+"남단B-2-6": "12-22|11:45|1|2|1|11:15,15:6,15:13|",
+"남단B-9-11": "12-22|11:45|2|0|2|16:18,11:15|",
+"남단B-1-4": "12-22|11:45|3|2|0|15:5,15:4|",
+"여단A-1-6": "12-22|11:45|4|2|0|15:7,15:7|",
+"여단A-2-10": "12-22|11:45|5|2|1|10:15,15:12,15:7|",
+"여단A-4-11": "12-22|11:45|6|2|1|15:6,8:15,15:10|",
+"여단A-5-9": "12-22|11:45|7|2|1|15:6,12:15,15:11|",
+"여단A-7-8": "12-22|11:45|8|0|2|8:15,10:15|",
+"여단B-6-10": "12-22|11:45|9|2|1|16:14,17:19,15:8|",
+"여단B-5-7": "12-22|12:20|1|2|0|15:11,17:15|",
+"여단B-1-2": "12-22|12:20|2|2|1|13:15,15:7,15:10|",
+"여단B-3-8": "12-22|12:20|3|2|0|18:16,15:11|",
+"여단B-4-11": "12-22|12:20|4|2|0||w",
+"여복-1-10": "12-22|15:15|1|2|0|15:12,15:8|",
+"여복-2-11": "12-22|15:15|2|0|2|5:15,6:15|",
+"여복-3-14": "12-22|15:15|3|0|2|11:15,14:16|",
+"여복-4-15": "12-22|15:15|4|1|2|15:11,12:15,12:15|",
+"여복-5-6": "12-22|15:15|5|0|2|12:15,12:15|",
+"여복-7-12": "12-22|15:15|6|2|0|15:8,15:5|",
+"여복-9-13": "12-22|15:15|7|2|0|15:5,15:10|",
+"남복-1-6": "12-22|15:15|8|0|2|12:15,12:15|",
+"남복-3-11": "12-22|15:15|9|0|2|9:15,13:15|",
+"남복-4-5": "12-22|15:50|1|2|0|15:11,15:7|",
+"남복-7-8": "12-22|15:50|2|2|0||w",
+"남복-9-12": "12-22|15:50|3|2|1|15:8,14:16,15:8|",
+"남복-2-13": "12-22|15:50|4|0|2|2:15,9:15|",
+"혼복-1-9": "12-22|15:50|5|0|2|8:15,6:15|",
+"혼복-3-10": "12-22|15:50|6|2|1|12:15,15:13,15:10|",
+"혼복-6-7": "12-22|15:50|7|0|2|6:15,13:15|",
+"혼복-2-5": "12-22|15:50|8|0|2|9:15,9:15|",
+"혼복-4-8": "12-22|15:50|9|1|2|15:11,11:15,13:15|",
+"여복-2-4": "12-23|10:00|1|",
+"여복-3-12": "12-23|10:00|2|",
+"여복-5-9": "12-23|10:00|3|",
+"여복-6-8": "12-23|10:00|4|",
+"여복-7-10": "12-23|10:00|5|",
+"여복-11-15": "12-23|10:00|6|",
+"여복-13-14": "12-23|10:00|7|",
+"남복-1-13": "12-23|10:00|8|",
+"남복-4-7": "12-23|10:00|9|0|2||w",
+"남복-8-9": "12-23|10:35|1|",
+"남복-10-11": "12-23|10:35|2|",
+"남복-2-12": "12-23|10:35|3|",
+"남복-3-6": "12-23|10:35|4|",
+"남단A-1-4": "12-23|11:10|1|",
+"남단A-5-11": "12-23|11:10|2|",
+"남단A-8-12": "12-23|11:10|3|",
+"남단A-9-10": "12-23|11:10|4|",
+"남단A-6-7": "12-23|11:10|5|",
+"남단A-2-3": "12-23|11:10|6|",
+"남단B-2-12": "12-23|11:10|7|",
+"남단B-6-10": "12-23|11:10|8|",
+"남단B-4-9": "12-23|11:10|9|",
+"남단B-7-11": "12-23|11:45|1|",
+"남단B-3-8": "12-23|11:45|2|",
+"남단B-1-5": "12-23|11:45|3|",
+"여단A-3-10": "12-23|11:45|4|",
+"여단A-1-4": "12-23|11:45|5|",
+"여단A-2-9": "12-23|11:45|6|",
+"여단A-8-11": "12-23|11:45|7|",
+"여단A-5-7": "12-23|11:45|8|",
+"여단B-10-11": "12-23|11:45|9|",
+"여단B-7-9": "12-23|12:20|1|",
+"여단B-6-8": "12-23|12:20|2|",
+"여단B-1-3": "12-23|12:20|3|",
+"여단B-2-4": "12-23|12:20|4|0|2||w",
+"여복-1-14": "12-23|15:15|1|",
+"여복-2-12": "12-23|15:15|2|",
+"여복-3-11": "12-23|15:15|3|",
+"여복-4-9": "12-23|15:15|4|",
+"여복-5-15": "12-23|15:15|5|",
+"여복-6-13": "12-23|15:15|6|",
+"여복-8-10": "12-23|15:15|7|",
+"남복-7-11": "12-23|15:15|8|2|0||w",
+"남복-5-9": "12-23|15:15|9|",
+"남복-2-8": "12-23|15:50|1|",
+"남복-4-6": "12-23|15:50|2|",
+"남복-10-12": "12-23|15:50|3|",
+"남복-3-13": "12-23|15:50|4|",
+"혼복-1-10": "12-23|15:50|5|",
+"혼복-7-9": "12-23|15:50|6|",
+"혼복-3-5": "12-23|15:50|7|",
+"혼복-4-6": "12-23|15:50|8|",
+"혼복-2-8": "12-23|15:50|9|",
+"남단A-1-3": "12-23|16:25|1|",
+"남단A-4-6": "12-23|16:25|2|",
+"남단A-8-10": "12-23|16:25|3|",
+"남단A-7-12": "12-23|16:25|4|",
+"남단A-5-9": "12-23|16:25|5|",
+"남단A-2-11": "12-23|16:25|6|",
+"남단B-5-12": "12-23|16:25|7|",
+"남단B-6-8": "12-23|16:25|8|",
+"남단B-1-9": "12-23|16:25|9|",
+"남단B-2-7": "12-23|17:00|1|",
+"남단B-10-11": "12-23|17:00|2|",
+"남단B-3-4": "12-23|17:00|3|",
+"여단A-4-6": "12-23|17:00|4|",
+"여단A-3-9": "12-23|17:00|5|",
+"여단A-1-8": "12-23|17:00|6|",
+"여단A-2-7": "12-23|17:00|7|",
+"여단A-5-11": "12-23|17:00|8|",
+"여단B-1-7": "12-23|17:00|9|",
+"여단B-5-9": "12-23|17:35|1|",
+"여단B-6-11": "12-23|17:35|2|",
+"여단B-2-8": "12-23|17:35|3|",
+"여단B-3-4": "12-23|17:35|4|0|2||w",
+"여복-1-13": "12-24|10:00|1|",
+"여복-2-14": "12-24|10:00|2|",
+"여복-3-5": "12-24|10:00|3|",
+"여복-4-8": "12-24|10:00|4|",
+"여복-6-12": "12-24|10:00|5|",
+"여복-7-9": "12-24|10:00|6|",
+"여복-10-11": "12-24|10:00|7|",
+"남복-3-7": "12-24|10:00|8|0|2||w",
+"남복-2-5": "12-24|10:00|9|",
+"남복-1-10": "12-24|10:35|1|",
+"남복-6-8": "12-24|10:35|2|",
+"남복-9-13": "12-24|10:35|3|",
+"남복-4-11": "12-24|10:35|4|",
+"혼복-1-7": "12-24|10:35|5|",
+"혼복-5-10": "12-24|10:35|6|",
+"혼복-4-9": "12-24|10:35|7|",
+"혼복-3-8": "12-24|10:35|8|",
+"혼복-2-6": "12-24|10:35|9|",
+"남단A-3-6": "12-24|11:10|1|",
+"남단A-2-9": "12-24|11:10|2|",
+"남단A-4-12": "12-24|11:10|3|",
+"남단A-1-11": "12-24|11:10|4|",
+"남단A-5-10": "12-24|11:10|5|",
+"남단A-7-8": "12-24|11:10|6|",
+"남단B-2-11": "12-24|11:10|7|",
+"남단B-7-8": "12-24|11:10|8|",
+"남단B-5-6": "12-24|11:10|9|",
+"남단B-9-10": "12-24|11:45|1|",
+"남단B-1-3": "12-24|11:45|2|",
+"남단B-4-12": "12-24|11:45|3|",
+"여단A-9-10": "12-24|11:45|4|",
+"여단A-6-8": "12-24|11:45|5|",
+"여단A-3-7": "12-24|11:45|6|",
+"여단A-1-5": "12-24|11:45|7|",
+"여단A-2-11": "12-24|11:45|8|",
+"여단B-8-10": "12-24|11:45|9|",
+"여단B-2-7": "12-24|12:20|1|",
+"여단B-3-5": "12-24|12:20|2|",
+"여단B-6-9": "12-24|12:20|3|",
+"여단B-1-11": "12-24|12:20|4|",
+"여복-1-12": "12-24|15:15|1|",
+"여복-2-15": "12-24|15:15|2|",
+"여복-3-9": "12-24|15:15|3|",
+"여복-4-10": "12-24|15:15|4|",
+"여복-5-7": "12-24|15:15|5|",
+"여복-6-14": "12-24|15:15|6|",
+"여복-8-13": "12-24|15:15|7|",
+"여복-1-7": "12-25|10:00|1|",
+"여복-2-9": "12-25|10:00|2|",
+"여복-3-15": "12-25|10:00|3|",
+"여복-4-12": "12-25|10:00|4|",
+"여복-5-10": "12-25|10:00|5|",
+"여복-6-11": "12-25|10:00|6|",
+"여복-8-14": "12-25|10:00|7|",
+"남복-7-13": "12-25|10:00|8|2|0||w",
+"남복-3-5": "12-25|10:00|9|",
+"남복-8-10": "12-25|10:35|1|",
+"남복-1-11": "12-25|10:35|2|",
+"남복-4-12": "12-25|10:35|3|",
+"남복-2-9": "12-25|10:35|4|",
+"혼복-1-5": "12-25|10:35|5|",
+"혼복-4-7": "12-25|10:35|6|",
+"혼복-8-10": "12-25|10:35|7|",
+"혼복-2-9": "12-25|10:35|8|",
+"혼복-3-6": "12-25|10:35|9|",
+"남단A-2-10": "12-25|11:10|1|",
+"남단A-1-9": "12-25|11:10|2|",
+"남단A-3-12": "12-25|11:10|3|",
+"남단A-5-8": "12-25|11:10|4|",
+"남단A-6-11": "12-25|11:10|5|",
+"남단A-4-7": "12-25|11:10|6|",
+"남단B-5-8": "12-25|11:10|7|",
+"남단B-1-10": "12-25|11:10|8|",
+"남단B-3-11": "12-25|11:10|9|",
+"남단B-7-12": "12-25|11:45|1|",
+"남단B-6-9": "12-25|11:45|2|",
+"남단B-2-4": "12-25|11:45|3|",
+"여단A-4-8": "12-25|11:45|4|",
+"여단A-7-10": "12-25|11:45|5|",
+"여단A-5-6": "12-25|11:45|6|",
+"여단A-3-11": "12-25|11:45|7|",
+"여단A-1-2": "12-25|11:45|8|",
+"여단B-3-10": "12-25|11:45|9|",
+"여단B-4-7": "12-25|12:20|1|2|0||w",
+"여단B-2-5": "12-25|12:20|2|",
+"여단B-1-6": "12-25|12:20|3|",
+"여단B-8-9": "12-25|12:20|4|",
+"여복-1-8": "12-25|15:15|1|",
+"여복-2-6": "12-25|15:15|2|",
+"여복-3-7": "12-25|15:15|3|",
+"여복-4-11": "12-25|15:15|4|",
+"여복-5-14": "12-25|15:15|5|",
+"여복-9-15": "12-25|15:15|6|",
+"여복-12-13": "12-25|15:15|7|",
+"남복-11-13": "12-25|15:15|8|",
+"남복-1-12": "12-25|15:15|9|",
+"남복-5-6": "12-25|15:50|1|",
+"남복-7-9": "12-25|15:50|2|2|0||w",
+"남복-3-10": "12-25|15:50|3|",
+"남복-2-4": "12-25|15:50|4|",
+"남단A-6-9": "12-25|16:25|1|",
+"남단A-3-7": "12-25|16:25|2|",
+"남단A-11-12": "12-25|16:25|3|",
+"남단A-2-5": "12-25|16:25|4|",
+"남단A-4-8": "12-25|16:25|5|",
+"남단A-1-10": "12-25|16:25|6|",
+"남단B-1-11": "12-25|16:25|7|",
+"남단B-2-5": "12-25|16:25|8|",
+"남단B-6-12": "12-25|16:25|9|",
+"남단B-4-10": "12-25|17:00|1|",
+"남단B-8-9": "12-25|17:00|2|",
+"남단B-3-7": "12-25|17:00|3|",
+"여단A-7-9": "12-25|17:00|4|",
+"여단A-4-5": "12-25|17:00|5|",
+"여단A-10-11": "12-25|17:00|6|",
+"여단A-2-6": "12-25|17:00|7|",
+"여단A-1-3": "12-25|17:00|8|",
+"여단B-4-10": "12-25|17:00|9|2|0||w",
+"여단B-3-7": "12-25|17:35|1|",
+"여단B-5-8": "12-25|17:35|2|",
+"여단B-1-9": "12-25|17:35|3|",
+"여단B-2-11": "12-25|17:35|4|",
+"여복-1-15": "12-26|10:00|1|",
+"여복-2-8": "12-26|10:00|2|",
+"여복-4-14": "12-26|10:00|3|",
+"여복-5-13": "12-26|10:00|4|",
+"여복-6-10": "12-26|10:00|5|",
+"여복-7-11": "12-26|10:00|6|",
+"여복-9-12": "12-26|10:00|7|",
+"남복-1-5": "12-26|10:00|8|",
+"남복-6-7": "12-26|10:00|9|0|2||w",
+"남복-2-3": "12-26|10:35|1|",
+"남복-8-11": "12-26|10:35|2|",
+"남복-4-10": "12-26|10:35|3|",
+"남복-12-13": "12-26|10:35|4|",
+"혼복-1-4": "12-26|10:35|5|",
+"혼복-5-8": "12-26|10:35|6|",
+"혼복-2-7": "12-26|10:35|7|",
+"혼복-6-10": "12-26|10:35|8|",
+"혼복-3-9": "12-26|10:35|9|",
+"남단A-7-11": "12-26|11:10|1|",
+"남단A-6-10": "12-26|11:10|2|",
+"남단A-3-4": "12-26|11:10|3|",
+"남단A-9-12": "12-26|11:10|4|",
+"남단A-2-8": "12-26|11:10|5|",
+"남단A-1-5": "12-26|11:10|6|",
+"남단B-1-6": "12-26|11:10|7|",
+"남단B-4-7": "12-26|11:10|8|",
+"남단B-3-12": "12-26|11:10|9|",
+"남단B-2-9": "12-26|11:45|1|",
+"남단B-8-10": "12-26|11:45|2|",
+"남단B-5-11": "12-26|11:45|3|",
+"여단A-5-8": "12-26|11:45|4|",
+"여단A-9-11": "12-26|11:45|5|",
+"여단A-2-4": "12-26|11:45|6|",
+"여단A-1-10": "12-26|11:45|7|",
+"여단A-3-6": "12-26|11:45|8|",
+"여단B-2-10": "12-26|11:45|9|",
+"여단B-7-11": "12-26|12:20|1|",
+"여단B-1-5": "12-26|12:20|2|",
+"여단B-4-6": "12-26|12:20|3|2|0||w",
+"여단B-3-9": "12-26|12:20|4|",
+"여복-1-5": "12-26|15:15|1|",
+"여복-2-7": "12-26|15:15|2|",
+"여복-3-10": "12-26|15:15|3|",
+"여복-4-6": "12-26|15:15|4|",
+"여복-8-9": "12-26|15:15|5|",
+"여복-11-13": "12-26|15:15|6|",
+"여복-14-15": "12-26|15:15|7|",
+"여복-1-11": "12-27|10:00|1|",
+"여복-3-4": "12-27|10:00|2|",
+"여복-5-8": "12-27|10:00|3|",
+"여복-6-9": "12-27|10:00|4|",
+"여복-7-13": "12-27|10:00|5|",
+"여복-10-15": "12-27|10:00|6|",
+"여복-12-14": "12-27|10:00|7|",
+"남복-1-9": "12-27|10:00|8|",
+"남복-2-11": "12-27|10:00|9|",
+"남복-5-12": "12-27|10:35|1|",
+"남복-3-4": "12-27|10:35|2|",
+"남복-8-13": "12-27|10:35|3|",
+"남복-6-10": "12-27|10:35|4|",
+"혼복-1-8": "12-27|10:35|5|",
+"혼복-2-4": "12-27|10:35|6|",
+"혼복-5-6": "12-27|10:35|7|",
+"혼복-3-7": "12-27|10:35|8|",
+"혼복-9-10": "12-27|10:35|9|",
+"남단A-10-12": "12-27|11:10|1|",
+"남단A-7-9": "12-27|11:10|2|",
+"남단A-3-8": "12-27|11:10|3|",
+"남단A-5-6": "12-27|11:10|4|",
+"남단A-1-2": "12-27|11:10|5|",
+"남단A-4-11": "12-27|11:10|6|",
+"남단B-4-8": "12-27|11:10|7|",
+"남단B-11-12": "12-27|11:10|8|",
+"남단B-3-10": "12-27|11:10|9|",
+"남단B-1-2": "12-27|11:45|1|",
+"남단B-5-9": "12-27|11:45|2|",
+"남단B-6-7": "12-27|11:45|3|",
+"여단A-7-11": "12-27|11:45|4|",
+"여단A-2-8": "12-27|11:45|5|",
+"여단A-1-9": "12-27|11:45|6|",
+"여단A-3-4": "12-27|11:45|7|",
+"여단A-6-10": "12-27|11:45|8|",
+"여단B-9-10": "12-27|11:45|9|",
+"여단B-4-5": "12-27|12:20|1|2|0||w",
+"여단B-2-6": "12-27|12:20|2|",
+"여단B-1-8": "12-27|12:20|3|",
+"여단B-3-11": "12-27|12:20|4|",
+"여복-1-9": "12-27|15:15|1|",
+"여복-2-13": "12-27|15:15|2|",
+"여복-3-8": "12-27|15:15|3|",
+"여복-4-7": "12-27|15:15|4|",
+"여복-5-11": "12-27|15:15|5|",
+"여복-6-15": "12-27|15:15|6|",
+"여복-10-12": "12-27|15:15|7|",
+"남복-3-12": "12-27|15:15|8|",
+"남복-4-8": "12-27|15:15|9|",
+"남복-9-10": "12-27|15:50|1|",
+"남복-1-2": "12-27|15:50|2|",
+"남복-6-11": "12-27|15:50|3|",
+"남복-5-7": "12-27|15:50|4|0|2||w",
+"남단A-5-12": "12-27|16:25|1|",
+"남단A-2-6": "12-27|16:25|2|",
+"남단A-1-8": "12-27|16:25|3|",
+"남단A-4-9": "12-27|16:25|4|",
+"남단A-3-11": "12-27|16:25|5|",
+"남단A-7-10": "12-27|16:25|6|",
+"남단B-1-12": "12-27|16:25|7|",
+"남단B-5-7": "12-27|16:25|8|",
+"남단B-3-9": "12-27|16:25|9|",
+"남단B-2-10": "12-27|17:00|1|",
+"남단B-4-6": "12-27|17:00|2|",
+"남단B-8-11": "12-27|17:00|3|",
+"여단A-2-5": "12-27|17:00|4|",
+"여단A-1-7": "12-27|17:00|5|",
+"여단A-3-8": "12-27|17:00|6|",
+"여단A-6-9": "12-27|17:00|7|",
+"여단A-4-10": "12-27|17:00|8|",
+"여단B-1-10": "12-27|17:00|9|",
+"여단B-7-8": "12-27|17:35|1|",
+"여단B-5-11": "12-27|17:35|2|",
+"여단B-3-6": "12-27|17:35|3|",
+"여단B-4-9": "12-27|17:35|4|2|0||w",
+"여복-1-6": "12-28|10:00|1|",
+"여복-2-10": "12-28|10:00|2|",
+"여복-3-13": "12-28|10:00|3|",
+"여복-4-5": "12-28|10:00|4|",
+"여복-7-14": "12-28|10:00|5|",
+"여복-8-15": "12-28|10:00|6|",
+"여복-11-12": "12-28|10:00|7|",
+"남복-1-7": "12-28|10:00|8|0|2||w",
+"남복-2-6": "12-28|10:00|9|",
+"남복-4-9": "12-28|10:35|1|",
+"남복-5-11": "12-28|10:35|2|",
+"남복-8-12": "12-28|10:35|3|",
+"남복-10-13": "12-28|10:35|4|",
+"남단-4-4": "12-28|10:35|5|",
+"남단-5-5": "12-28|10:35|6|",
+"여단-3-3": "12-28|10:35|7|",
+"여단-4-4": "12-28|10:35|8|"};
+const BASE_AT='12.22 전 경기 결과 반영';
+const N={
+남단A:'이혁재:국군체육부대 박상용:요넥스 도동욱:백석대 최평강:삼성생명 전혁진:제주특별자치도청 정이수:한국체대 박성주:원광대 김해든:인천국제공항 박시현:당진시청 나선재:전대사대부고 조현우:김천시청 전성빈:서울체고',
+남단B:'김태현:정주고 전우주:구미시체육회 고세영:이천시청 정민선:당진시청 이선진:요넥스 문종우:경희대 김태민:원광대 이유준:국군체육부대 김병재:삼성생명 최정인:인하대 유태빈:김천시청 윤호성:한국체대',
+여단A:'이소율:삼성생명 목지원:경남대 이송연:영덕고 신비:한국체대 백승연:화성특례시청 김가람:정관장 유아연:화순군청 이다현:인천대 김한비:창덕여고 최효원:포천시청 김민선:삼성생명',
+여단B:'김민지:삼성생명 김도연:전북은행 인설아:창덕여고 박소연:부산외대 서보현:MG새마을금고 김예리:한국체대 이다희:정관장 김보혜:성지여고 박가은:김천시청 배경은:화성특례시청 부서연:인천대',
+남복:'박희영/진성익:당진시청/광주은행 신태양/김민승:김천시청/당진시청 진용/조송현:요넥스/광주은행 최하민/김무원:구미시체육회/서울체고 이민서/이상민:인천국제공항 이민욱/최민규:경희대/한국체대 김영혁/이상원:김천시청/당진시청 박승민/강건희:경희대/백석대 김민건/이현섭:백석대/한국체대 나성승/왕찬:김천시청 조문희/이용희:인하대 강민혁/이종민:삼성생명 이민재/박정빈:정주고',
+여복:'김혜정/김보령:삼성생명/김천시청 이유림/김유정:삼성생명 윤예림/고희주:정관장 이연우/박민지:삼성생명/영동군청 천세연/홍유빈:경남대/한국체대 손수빈/김민채:전주성심여고/창덕여고 장현지/장민윤:화성특례시청/화순군청 이승희/박혜은:MG새마을금고 유다은/김애린:인천대 문인서/박슬:전북은행/김천시청 김나연/이윤서:광주체고 김소희/천혜인:MG새마을금고/인천국제공항 이예나/지영빈:화성특례시청 김채정/오연주:부산외대/인천대 이채은/하지윤:국립군산대',
+혼복:'김선우/여서영:전대사대부고/광주체고 한정욱/권서영:한림대/한국체대 인석현/한승연:국군체육부대/화순군청 박범수/연서연:국군체육부대/김천시청 최지훈/임민지:백석대/경남대 이형우/이혜원:요넥스/MG새마을금고 홍지호/조유나:경희대/한국체대 김재현/장하정:요넥스/인천국제공항 박건우/조민서:서울체고/대구제일여상 김준영/성아영:충주시청/시흥시청'};
+for(const g in N)N[g]=N[g].split(' ').map(s=>s.split(':'));
+
+const EV={ms:{t:'남단',h:'남자단식',g:['남단A','남단B'],cut:3,n:'각 조 1~3위 선발. 4위끼리 맞붙어 승자가 7번째로 선발, 5위끼리는 순위결정전.'},ws:{t:'여단',h:'여자단식',g:['여단A','여단B'],cut:2,n:'각 조 1~2위 선발. 3위끼리, 4위끼리 순위결정전. 안세영, 김가은, 심유진 자동 선발.'},md:{t:'남복',h:'남자복식',g:['남복'],cut:4,n:'풀리그 1~4위 조 선발. 서승재/김원호 자동 선발.'},wd:{t:'여복',h:'여자복식',g:['여복'],cut:4,n:'풀리그 1~4위 조 선발. 이소희/백하나 자동 선발.'},xd:{t:'혼복',h:'혼합복식',g:['혼복'],cut:2,n:'풀리그 1~2위 조 선발.'}};
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),z=v=>String(v).replace(/\s/g,'');
+let page='',PV={},SV={},pvOk=false,CT={},ctOk=false,demo=null,dt=0,live=null,over={},at=0,M=[],by={},db=null,cloud=false,day='',q='',sel=null,ev='ms',view='live';
+const kst=()=>new Date(Date.now()+9*36e5).toISOString(),nowS=()=>kst().slice(5,16).replace('T',' ');
+const today=()=>kst().slice(5,10),days=Array.from({length:8},(_,i)=>'12-'+(21+i));
+day=days.includes(today())&&kst().startsWith('2026')?today():kst()<'2026-12-21'?days[0]:days[7];
+const E=[];for(const k in EV)for(const g of EV[k].g)N[g].forEach((p,i)=>E.push({g,i:i+1,n:p[0],o:p[1],k}));
+function build(){M=[];by={};const now=kst().slice(5,16).replace('T',' ');const all={...BASE,...over};for(const k in all){const[g,a,b]=k.split('-'),v=String(all[k]).split('|');if(v.length<4)continue;const po=!N[g];
+ const sets=(v[5]||'').split(',').filter(s=>/^\d+:\d+$/.test(s)).map(s=>s.split(':').map(Number));
+ const m={k,g,a:+a,b:+b,d:v[0],t:v[1],c:+v[2],s:v[3]===''?null:+v[3],r:v[3]===''?null:+v[4],sets,wo:v[6]==='w',po};
+ if(!po&&(!N[g][a-1]||!N[g][b-1]))continue;
+ m.done=m.s!==null&&Math.max(m.s,m.r)===2;m.cnt=m.done&&(!m.wo||m.sets.length>0||m.d+' '+m.t<=now);
+ m.top=po?(v[7]||`B조 ${b}위`):N[g][b-1][0];m.bot=po?(v[8]||`A조 ${a}위`):N[g][a-1][0];M.push(m);by[k]=m}
+ WD=EDW||WD0;M.forEach(m=>{m.c0=m.c;if(+CT[m.k])m.c=+CT[m.k];m.off=m.done;if(!m.done&&!m.po){const X=WD[m.g]||[],xb=X.includes(m.b),xa=X.includes(m.a);if(xa||xb){m.s=xb?0:2;m.r=xb?2:0;m.sets=[];m.wo=m.done=m.cnt=m.wdx=true}}});
+ for(const k in ED){const m=by[k];if(!m)continue;const[a,b,t,w]=String(ED[k]).split('|');if(m.off){m.edc=(m.s!==+a||m.r!==+b);continue}if(m.wdx||!(+a>1||+b>1))continue;m.s=+a;m.r=+b;m.sets=(t||'').split(',').filter(x=>/^\d+:\d+$/.test(x)).map(x=>x.split(':').map(Number));m.wo=w==='w';m.done=m.cnt=m.ed=true}
+ for(const k in PV)if(by[k])prov(by[k],PV[k]);M.sort((x,y)=>(x.d+x.t).localeCompare(y.d+y.t)||x.c0-y.c0)}
+
+const lab=m=>m.po?m.g+' 순위전':m.g.length>2?m.g.slice(0,2)+' '+m.g[2]+'조':m.g;
+const won=(x,y)=>x>=21||(x>=15&&x-y>=2),nm=n=>esc(n).replace('/','<br>'),src=()=>demo||live,fresh=()=>{const l=src();return l&&Date.now()-l.at<18e4};
+function dec(c){let A=0,B=0;c.s.forEach(([x,y])=>{if(won(x,y))A++;else if(won(y,x))B++});const m=M.find(m=>(z(m.top)===z(c.a)&&z(m.bot)===z(c.b))||(z(m.top)===z(c.b)&&z(m.bot)===z(c.a)));return{...c,A,B,end:A>1||B>1,cur:c.s[c.s.length-1]||[0,0],m}}
+const last={},flash={},who={},mark=(c,i)=>{const k=String(c.n),w=k in who?who[k]:c.v;if(c.end||w!==i)return'';const e=Date.now()-(flash[k]||0);return e<1400?` on hit" style="animation-delay:-${e}ms`:' on'};
+function prov(m,v){if(m.done)return;const[a,b,t]=String(v).split('|');if(!(+a>1||+b>1))return;m.s=+a;m.r=+b;m.sets=(t||'').split(',').filter(x=>/^\d+:\d+$/.test(x)).map(x=>x.split(':').map(Number));m.done=m.cnt=m.pv=true}
+const endVal=c=>{const f=z(c.m.top)===z(c.a),g=c.s.filter(([x,y])=>won(x,y)||won(y,x));return `${f?c.A:c.B}|${f?c.B:c.A}|${g.map(x=>(f?x:[x[1],x[0]]).join(':')).join(',')}`};
+const courts=()=>fresh()?(src().c||[]).map(dec).map(c=>{if(c.m&&!demo){if(parseInt(c.n))c.m.c=parseInt(c.n);if(c.end&&!c.m.done){PV[c.m.k]=endVal(c);prov(c.m,PV[c.m.k])}}return c}):[];
+function liveCard(c,me){const u=n=>me&&z(n)===z(me)?' me':'',gs=c.end?c.s:c.s.slice(0,-1);
+ return `<article class="lc ${c.end?'end':''}"><div class="lh"><span>${esc(c.n)}코트 ${esc(c.m?lab(c.m):c.g)}</span><span>${c.end?'종료':`<i></i>LIVE ${c.s.length}게임`}</span></div>
+<div class="lr"><b class="nm${u(c.a)}">${nm(c.a)}</b><div class="pt${mark(c,0)}">${c.end?c.A:esc(c.cur[0])}</div><div class="pt${mark(c,1)}">${c.end?c.B:esc(c.cur[1])}</div><b class="nm r${u(c.b)}">${nm(c.b)}</b></div>
+<div class="lf">${gs.map((g,i)=>`<span>${i+1}게임 <b>${esc(g[0])}:${esc(g[1])}</b></span>`).join('')||'<span>1게임 진행 중</span>'}</div></article>`}
+function mCard(m,o={}){const w=m.done?(m.s>m.r?0:1):-1,c=i=>w<0?'':w===i?'':' lose',u=i=>o.me===i?' me':'',wo=m.wo&&!m.sets.length;
+ const side=(n,i,id,r)=>m.po?`<b class="nm${r}${c(i)}">${nm(n)}</b>`:`<button class="nm${r}${c(i)}${u(id)}" data-e="${m.g}|${id}">${nm(n)}</button>`;
+ return `<article class="mc"><p class="mk">${lab(m)} ${m.c}코트${o.date?' '+m.d.replace('-','.')+' '+m.t:''}</p><div class="mr">${side(m.top,0,m.b,'')}<span class="sc${c(0)}">${m.done?m.s:''}</span><span class="mid">${m.done?(wo?'부전승':'종료'):o.date?'예정':m.t}</span><span class="sc${c(1)}">${m.done?m.r:''}</span>${side(m.bot,1,m.a,' r')}</div>${m.sets.length?`<p class="ms">${m.sets.map(s=>s.join(':')).join(' ')}</p>`:''}</article>`}
+const sh=(a,b)=>`<div class="sh"><b>${a}</b><span>${b||''}</span></div>`,list=a=>`<div class="list">${a.join('')}</div>`;
+const OFF='<a href="https://score.ohmyplay.com/tournament/2280/gym/7178/livescore/BT" target="_blank" rel="noopener">공식 중계판</a>';
+function track(cs){for(const c of cs){const k=String(c.n),p=last[k],s=c.s||[];if(p&&JSON.stringify(p)!==JSON.stringify(s)){const j=s.length>p.length?p.length-1:s.length-1,a=s[j]||[0,0],b=p[j]||[0,0],w=a[0]>b[0]?0:a[1]>b[1]?1:-1;if(w>=0){who[k]=w;flash[k]=Date.now()}else delete who[k]}last[k]=JSON.parse(JSON.stringify(s))}}
+const wipe=()=>{for(const o of[last,who,flash])for(const x in o)delete o[x]};
+function demoStart(){const td=days.includes(today())?today():day,k=(M.find(m=>m.d===td&&!m.done)||M.find(m=>m.d===td&&!m.wo))?.t,ms=M.filter(m=>m.d===td&&m.t===k&&!(m.wo&&!m.sets.length)).slice(0,9);
+ const init=[[[15,13],[8,11]],[[15,10],[9,15],[7,9]],[[3,5]],[[11,11]],[[14,12]],[[0,0]],[[15,12],[2,1]],[[6,9]],[[10,4]]];wipe();
+ demo={c:ms.map((m,j)=>({i:String(m.c),n:String(m.c),g:m.g,a:m.top,b:m.bot,s:init[j%9].map(x=>[...x]),v:j%2})),at:Date.now()};track(demo.c);
+ clearInterval(dt);dt=setInterval(demoTick,1300);sel=null;q='';$('q').value='';if(location.hash&&location.hash!=='#live')location.hash='live';else draw();scrollTo(0,0)}
+function demoTick(){const on=demo.c.filter(c=>!dec(c).end);if(!on.length)return demoStart();const c=on[Math.random()*on.length|0],i=Math.random()<.5?0:1,g=c.s[c.s.length-1];g[i]++;c.v=i;
+ if((won(g[0],g[1])||won(g[1],g[0]))&&!dec(c).end)c.s.push([0,0]);demo.at=Date.now();track(demo.c);liveDraw()}
+function demoStop(){clearInterval(dt);demo=null;wipe();track(live?.c||[]);draw()}
+function tile(n,c,m){const nn=v=>esc(v).replace('/','<br>');
+ if(c){const pv=c.end?[]:c.s.slice(0,-1),sc=i=>c.end?(i?c.B:c.A):esc(c.cur[i]),lo=i=>c.end&&(i?c.A>c.B:c.B>c.A)?' lose':'';
+  return `<article class="ct ${c.end?'':'live'}"><p><b>COURT ${esc(n)}</b><small>${esc(c.m?c.m.g.slice(0,2):'')}</small><span>${c.end?'종료':c.A+':'+c.B}</span></p>${[c.a,c.b].map((v,i)=>`<div class="tm${pv.length>1?' g3':''}${lo(i)}${mark(c,i)}"><span class="n">${nn(v)}</span>${pv.map(g=>`<i>${esc(g[i])}</i>`).join('')}<em>${sc(i)}</em></div>`).join('')}</article>`}
+ if(m){const lo=i=>m.done&&(i?m.s>m.r:m.r>m.s)?' lose':'';
+  return `<article class="ct"><p><b>COURT ${n}</b><small>${m.g.slice(0,2)}</small><span>${m.done?(m.wo&&!m.sets.length?'부전':'종료'):''}</span></p>${[m.top,m.bot].map((v,i)=>`<div class="${lo(i)}"><span class="n">${nn(v)}</span><em>${m.done?(i?m.r:m.s):''}</em></div>`).join('')}</article>`}
+ return `<article class="ct none"><p><b>COURT ${n}</b><span>경기 없음</span></p></article>`}
+let gh=0;
+function home(){const cs=courts(),on=cs.filter(c=>!c.end),td=days.includes(today())?today():day,now=nowS();let h='';
+ const und=M.filter(m=>m.d===td&&!m.done),k=und[0]?.t,C={},S={},gone=new Set(cs.filter(c=>c.end).map(c=>c.m));on.forEach(c=>C[parseInt(c.n)]=c);const mn=t=>+t.slice(0,2)*60+ +t.slice(3),lt=M.filter(m=>m.d===td&&((m.done&&m.sets.length)||on.some(c=>c.m===m))).reduce((a,m)=>m.t>a?m.t:a,''),old=m=>m.t<lt||(td===now.slice(0,5)&&mn(now.slice(6))-mn(m.t)>90);let wait=und.filter(m=>!gone.has(m)&&!on.some(c=>c.m===m)&&!old(m)),nx='';if(!on.length&&!wait.length){const u=M.filter(m=>m.d>td&&!m.done).sort((x,y)=>(x.d+x.t).localeCompare(y.d+y.t));if(u[0]){nx=`${+u[0].d.slice(3)}일 ${u[0].t} 첫 경기 예정`;wait=u.filter(m=>m.d===u[0].d&&m.t===u[0].t)}}let qi=0;for(let n=1;n<10;n++)if(!C[n]&&wait[qi])S[n]=wait[qi++];
+ h+=sh('라이브 스코어',on.length?on.length+'개 코트 경기 중':nx?nx:!fresh()&&wait[0]&&td+' '+wait[0].t<=now?'점수 수신 대기 중':'')+`<div class="g9${gh?' fit':''}${gh&&gh<380?' tight':''}" id="g9"${gh?` style="height:${gh}px"`:''}>${[1,2,3,4,5,6,7,8,9].map(n=>tile(n,C[n],S[n])).join('')}</div>`;
+ const e=EV[ev];
+ h+=`<div class="sh peek"><b>랭킹</b><span>아래로 내려 보기 <i></i></span></div><div class="lg" data-k="ev">${Object.entries(EV).map(([k,v])=>`<button data-ev="${k}" aria-pressed="${k===ev}"${k===ev?' class="sel"':''}>${v.t}</button>`).join('')}</div>`+e.g.map(g=>table(g,e.cut)).join('')+`<p class="note">왼쪽에 빨간 줄이 있는 랭킹이 현재 선발권입니다. 선수를 누르면 전적이 열립니다. <a href="#${ev}">${e.h} 리그 대진 보기</a></p>`;
+ const en=cs.filter(c=>c.end&&!(c.m&&c.m.done));if(en.length)h+=sh('방금 끝난 경기',en.length+'경기')+list(en.map(c=>liveCard(c)));
+ return h}
+function fit(){const g=$('g9');if(!g)return;const top=g.getBoundingClientRect().top+scrollY,v=Math.round(Math.max(326,Math.min(452,innerHeight*.9-top-22)));if(v!==gh){gh=v;g.style.height=v+'px';g.classList.add('fit');g.classList.toggle('tight',v<380)}}
+function fitT(){const t=$('ttl'),w=t.parentElement.clientWidth;t.style.fontSize='100px';const k=t.offsetWidth;t.style.fontSize=k?Math.floor(1000*w/k)/10+'px':'';fit()}
+addEventListener('resize',fitT);document.fonts?.ready?.then(fitT);
+const chips=()=>`<div class="sw"><div class="seg" id="days">${days.map((d,i)=>`<button data-d="${d}" aria-pressed="${d===day}">${+d.slice(3)}일 ${'월화수목금토일월'[i]}</button>`).join('')}</div></div>`,CL='<button class="cl" data-back="1">닫기</button>';
+const edges=()=>document.querySelectorAll('.sw').forEach(w=>{const e=w.firstElementChild;if(!e)return;w.classList.toggle('r',e.scrollLeft+e.clientWidth<e.scrollWidth-4);w.classList.toggle('l',e.scrollLeft>4)});new MutationObserver(edges).observe($('app'),{childList:true,subtree:true});addEventListener('scroll',edges,true);addEventListener('resize',edges);
+function info(){const L=a=>`<div class="tb"><ul class="ul">${a.map(x=>`<li>${x}</li>`).join('')}</ul></div>`;
+ return `<div class="pp">${CL}<h2>대회 요강</h2><p class="org">대한배드민턴협회 공지를 간추린 내용입니다. 최종 기준은 협회 공지를 따릅니다.</p>
+<h3>대회 개요</h3><div class="tb"><dl class="kv"><dt>기간</dt><dd>2026년 12월 21일(월)~28일(월), 8일</dd><dt>경기장</dt><dd>밀양시배드민턴경기장</dd><dt>연습장</dt><dd>밀양스포츠센터 (12.20~12.28)</dd><dt>주최</dt><dd>대한배드민턴협회</dd><dt>주관</dt><dd>경남배드민턴협회, 밀양시배드민턴협회</dd><dt>점수제</dt><dd>15점 3게임</dd><dt>공인구</dt><dd>요넥스 AS-50</dd><dt>대표자회의</dt><dd>12월 20일(일) 17:10, 경기장 회의실</dd></dl></div>
+<h3>선발 인원</h3><div class="tb"><dl class="kv"><dt>단식</dt><dd>남녀 각 7명</dd><dt>복식</dt><dd>남녀 각 10명</dd><dt>혼합복식</dt><dd>남녀 각 2명</dd></dl></div><p class="note">2027년 강화훈련 인원이 확정되면 선발 인원은 늘거나 줄 수 있습니다.</p>
+<h3>남자단식</h3>${L(['12명씩 2개 조로 나눠 조별 풀리그를 치릅니다.','<b>각 조 1~3위</b>, 6명을 선발합니다.','각 조 4위끼리 경기해 이긴 선수가 7번째로 선발되고, 진 선수는 8위가 됩니다.','각 조 5위끼리 경기해 9~10위를 정합니다.'])}
+<h3>여자단식</h3>${L(['11명씩 2개 조로 나눠 조별 풀리그를 치릅니다.','<b>각 조 1~2위</b>, 4명을 선발합니다.','각 조 3위끼리 5~6위, 4위끼리 7~8위를 정합니다.','안세영, 김가은, 심유진은 세계랭킹으로 자동 선발됩니다.'])}
+<h3>복식과 혼합복식</h3>${L(['종목별로 참가한 모든 조가 풀리그를 치러 랭킹을 정합니다.','남자복식과 여자복식은 <b>1~4위 조</b>, 혼합복식은 <b>1~2위 조</b>를 선발합니다.','남자복식 서승재/김원호, 여자복식 이소희/백하나는 자동 선발됩니다.','선발된 조는 선발 기간 동안 국가대표 복식조로 훈련과 국제대회에 나섭니다.','복식조 안에서 개인 우선순위는 국내랭킹으로 정합니다.'])}
+<h3>공통 사항</h3>${L(['순위결정전을 치른 선수는 국가대표에 결원이 생기면 성적순으로 교체 자격을 얻습니다.','라인 판정은 인/아웃 즉석 판독 시스템으로 확인합니다.','기권한 선수는 의료기관 진단서를 내야 하고, 내지 않으면 고의 기권으로 보아 다음 선발전 참가 자격을 잃습니다.','추천 선수 선발과 유튜브 중계는 없습니다.'])}
+<h3>참가 선수</h3>${Object.values(EV).map(e=>e.g.map(g=>sh(e.h+(g.length>2?' '+g[2]+'조':''),N[g].length+(g.includes('복')?'조':'명'))+`<div class="tb ent">${N[g].map((p,i)=>`<button data-e="${g}|${i+1}">${p[0]}<small>${p[1]}</small></button>`).join('')}</div>`).join('')).join('')}</div>`}
+function drawPage(){const po=M.filter(m=>m.po);return `<div class="pp">${CL}<h2>대진표</h2><p class="org">가로줄 선수 기준 게임 스코어입니다. 빨간 칸이 승, 파란 칸이 패, 흐린 숫자는 경기 예정일입니다.</p>${Object.values(EV).map(e=>`<h2>${e.h}</h2>`+e.g.map(cross).join('')).join('')}${po.length?'<h2>순위결정전</h2>'+list(po.map(m=>mCard(m,{date:1}))):''}</div>`}
+function sheet(){const ms=M.filter(m=>m.d===day),ts=[...new Set(ms.map(m=>m.t))],cs=[...new Set(ms.map(m=>m.c0))].sort((a,b)=>a-b);
+ return `<div class="pp">${CL}<h2>일정표</h2><p class="org">협회 일정표의 시간과 코트 배정입니다. 실제 코트는 현장에서 바뀔 수 있습니다.</p>${chips()}<div class="sw t"><div class="tb scroll" tabindex="0" style="margin-top:12px"><table class="tt"><thead><tr><th>시간</th>${cs.map(c=>`<th>${c}코트</th>`).join('')}</tr></thead><tbody>${ts.map(t=>`<tr><th>${t}</th>${cs.map(c=>{const m=ms.find(m=>m.t===t&&m.c0===c);return m?`<td><b>${lab(m)}${m.po?'':' '+m.a+':'+m.b}</b><span>${esc(m.top)}</span><span>${esc(m.bot)}</span>${m.done?`<em>${m.s}:${m.r}</em>`:''}</td>`:'<td></td>'}).join('')}</tr>`).join('')}</tbody></table></div></div></div>`}
+function sched(){const G={};M.filter(m=>m.d===day).forEach(m=>(G[m.t]??=[]).push(m));
+ return chips()+Object.keys(G).map(t=>sh(t,G[t].length+'경기')+list(G[t].map(m=>mCard(m)))).join('')}
+const WD0={남복:[7],여단B:[4]};let regate=null,refav=null,me=null,adminOk=false,WD=WD0,ED={},EDW=null,edG='남단A',edK='',edV=null,edMsg='',wdG='남단A',wdI=1;try{me=JSON.parse(localStorage.getItem('kbt-who2'))}catch(e){}
+function rank(g,bf){const X=WD[g]||[],S=N[g].map((p,i)=>({i:i+1,n:p[0],o:p[1],w:0,l:0,gw:0,gl:0,gd:0,pd:0,wd:X.includes(i+1)}));
+ for(const m of M)if(m.g===g&&m.cnt&&!(bf&&m.d>=bf)&&!X.includes(m.a)&&!X.includes(m.b)){const T=S[m.b-1],B=S[m.a-1],x=m.s>m.r;(x?T:B).w++;(x?B:T).l++;T.gd+=m.s-m.r;B.gd-=m.s-m.r;T.gw+=m.s;T.gl+=m.r;B.gw+=m.r;B.gl+=m.s;const p=m.sets.reduce((z,s)=>z+s[0]-s[1],0);T.pd+=p;B.pd-=p}
+ const h=(x,y)=>{const m=by[`${g}-${Math.min(x.i,y.i)}-${Math.max(x.i,y.i)}`];if(!m||!m.cnt||(bf&&m.d>=bf))return 0;const hi=m.s>m.r;return (x.i>y.i)===hi?-1:1};
+ const f=(x,y)=>y.gd-x.gd||y.pd-x.pd,G={};S.forEach(s=>s.wd||(G[s.w+'_'+s.l]??=[]).push(s));
+ return Object.values(G).sort((x,y)=>y[0].w-x[0].w||x[0].l-y[0].l).flatMap(z=>z.length===2?z.sort((x,y)=>h(x,y)||f(x,y)):z.sort((x,y)=>f(x,y)||h(x,y))).concat(S.filter(s=>s.wd))}
+
+const sg=n=>(n>0?'+':'')+n;
+function table(g,cut){const X=WD[g]||[],ds=[...new Set(M.filter(m=>m.g===g&&m.cnt&&!X.includes(m.a)&&!X.includes(m.b)).map(m=>m.d))].sort(),mv={};if(ds.length>1)rank(g,ds[ds.length-1]).forEach((p,j)=>{if(!p.wd)mv[p.i]=j});return `<h3>${g.length>2?g[2]+'조':'풀리그'} 랭킹</h3><div class="tb"><table class="st"><thead><tr><th>랭킹</th><th>선수</th><th class="mvc">등락</th><th>승</th><th>패</th><th>득</th><th>실</th><th>승점</th></tr></thead><tbody>${rank(g).map((p,j)=>{const d=p.wd||!(p.i in mv)?0:mv[p.i]-j;return `<tr class="${j<cut?'in':''}"><td>${p.wd?'-':j+1}</td><td><button data-e="${g}|${p.i}">${p.n}<small>${p.o}${p.wd?' · 기권':''}</small></button></td><td class="mvc">${d?`<i class="mv ${d>0?'up':'dn'}">${d>0?'▲+'+d:'▼'+d}</i>`:''}</td><td>${p.w}</td><td>${p.l}</td><td>${p.gw}</td><td>${p.gl}</td><td>${sg(p.gd)}</td></tr>`}).join('')}</tbody></table></div>`}
+function cross(g){const P=N[g];return `<h3>${g.length>2?g[2]+'조 ':''}대진표</h3><div><table class="x" style="--n:${P.length}"><tr><th>선수</th>${P.map((p,i)=>`<th title="${p[0]}">${i+1}</th>`).join('')}</tr>${P.map((p,i)=>`<tr><th><i>${i+1}</i><span>${p[0].replace('/','<br>')}</span></th>${P.map((_,j)=>{if(i===j)return'<td class="z"></td>';const a=Math.min(i,j)+1,b=Math.max(i,j)+1,m=by[`${g}-${a}-${b}`];if(!m)return'<td></td>';if(!m.done)return`<td class="n1">${+m.d.slice(3)}</td>`;const me=i>j?m.s:m.r,ot=i>j?m.r:m.s;return`<td class="${me>ot?'w1':'l1'}">${me}:${ot}</td>`}).join('')}</tr>`).join('')}</table></div>`}
+
+function tables(){const e=EV[ev];return `<div class="lg" data-k="ev">${Object.entries(EV).map(([k,v])=>`<a href="#${k}"${k===ev?' aria-current="page" class="sel"':''}>${v.t}</a>`).join('')}</div><h2>${e.h}</h2><p class="desc">${e.n}<br>빨간 줄은 현재 선발권. 선수를 누르면 전적이 열립니다.</p>${e.g.map(g=>table(g,e.cut)).join('')}<h2>리그 대진</h2><p class="note">가로줄 선수 기준 게임 스코어입니다. 빨간 칸이 승, 파란 칸이 패, 흐린 숫자는 경기 예정일입니다.</p>${e.g.map(cross).join('')}`}
+function fav(){if(!me?.f)return'';const[g,x]=me.f.split('|'),i=+x,p=N[g]&&N[g][i-1];if(!p)return'';const R=rank(g),pos=R.findIndex(q=>q.i===i),r=R[pos],ms=M.filter(m=>m.g===g&&(m.a===i||m.b===i)),lc=courts().find(c=>!c.end&&c.m&&ms.includes(c.m)),nx=ms.find(m=>!m.done),op=m=>esc(m.a===i?N[g][m.b-1][0]:N[g][m.a-1][0]);
+ return `<div class="fv" data-e="${g}|${i}" role="button" tabindex="0" aria-label="${esc(p[0])} 전적 보기"><span>관심 선수 · ${lab({g})}</span><b>${esc(p[0])}<small>${esc(p[1])}</small></b><em>${r.wd?'-':pos+1}<small>${r.wd?'':'위'}</small></em><u><button class="fvc" data-refav="1" aria-label="관심 선수 바꾸기"><svg viewBox="0 0 16 16" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h10M9.5 2.5 12 5 9.5 7.5M14 11H4M6.5 8.5 4 11l2.5 2.5"/></svg></button>${r.wd?'기권':`${r.w}승 ${r.l}패 · 승률 ${r.w+r.l?Math.round(100*r.w/(r.w+r.l))+'%':'-'}`}${lc?` · <b>지금 ${esc(lc.n)}코트 경기 중</b>`:''}</u></div>`}
+function panel(g,i){const p=N[g][i-1],R=rank(g),pos=R.findIndex(x=>x.i===i),r=R[pos],e=EV[E.find(x=>x.g===g).k],ms=M.filter(m=>m.g===g&&(m.a===i||m.b===i));
+ const lc=courts().find(c=>!c.end&&(z(c.a)===z(p[0])||z(c.b)===z(p[0]))),done=ms.filter(m=>m.cnt).reverse(),rest=ms.filter(m=>!m.cnt&&!(lc&&lc.m===m)),card=m=>mCard(m,{me:i,date:1});
+ return `<div class="pp"><button class="cl" data-x="1">닫기</button><h2>${p[0]}</h2><p class="org">${p[1]}</p>
+<div class="hl"><em>${r.wd?'-':pos+1}<small>${r.wd?'':'위'}</small></em><div>${e.h}${g.length>2?' '+g[2]+'조':''}<small>${r.wd?'기권':pos<e.cut?'현재 선발권 안':'현재 선발권 밖'}, ${R.length}${g.includes('복')?'조':'명'} 중</small></div><strong>${r.w}승 ${r.l}패<small class="wr">승률 ${r.w+r.l?Math.round(100*r.w/(r.w+r.l))+'%':'-'}</small><small>득 ${r.gw}, 실 ${r.gl}, 승점 ${sg(r.gd)}</small></strong></div>
+${lc?sh('지금 경기 중')+liveCard(lc,p[0]):rest[0]?sh('다음 경기')+card(rest[0]):sh('다음 경기')+'<p class="note">남은 경기가 없습니다.</p>'}
+${sh('지금까지 경기',done.length+'경기')}${done.length?list(done.map(card)):'<p class="note">아직 끝난 경기가 없습니다.</p>'}
+${rest.length>(lc?0:1)?sh('남은 경기',(rest.length-(lc?0:1))+'경기')+list(rest.slice(lc?0:1).map(card)):''}</div>`}
+function found(){const k=z(q),r=E.filter(e=>z(e.n).includes(k)||z(e.o).includes(k));if(r.length===1)return panel(r[0].g,r[0].i);
+ if(!r.length)return `<div class="pp"><p class="note">‘${esc(q)}’ 선수를 찾지 못했습니다. 이름의 일부만 입력해 보세요.</p></div>`;
+ return `<div class="res">${r.map(e=>`<button data-e="${e.g}|${e.i}"><span>${e.n}</span><small>${e.o}<br>${EV[e.k].h}${e.g.length>2?' '+e.g[2]+'조':''}</small></button>`).join('')}</div>`}
+const LP={};let dragging=false,pend=false;
+function lens(bar){const it=bar.querySelector('.sel');if(!it)return;let l=bar.querySelector('.lens');const t={x:it.offsetLeft,w:it.offsetWidth};
+ if(!l){l=document.createElement('i');l.className='lens';l.setAttribute('aria-hidden','true');const p=LP[bar.dataset.k]||t;l.style.transition='none';l.style.width=p.w+'px';l.style.transform=`translateX(${p.x}px)`;bar.prepend(l);l.offsetWidth;l.style.transition=''}
+ l.style.width=t.w+'px';l.style.transform=`translateX(${t.x}px)`;LP[bar.dataset.k]=t}
+const lensAll=()=>document.querySelectorAll('.lg').forEach(lens);addEventListener('resize',lensAll);document.fonts?.ready?.then(lensAll);
+document.addEventListener('dragstart',e=>{if(e.target.closest?.('.lg'))e.preventDefault()});
+document.addEventListener('pointerdown',e=>{const bar=e.target.closest?.('.lg'),l=bar?.querySelector('.lens');if(!l||e.button>0)return;const r=bar.getBoundingClientRect(),x0=e.clientX,its=[...bar.children].filter(x=>x!==l);let moved=false,px=0;
+ bar.classList.add('press');
+ const mv=v=>{if(!moved&&Math.abs(v.clientX-x0)<6)return;if(!moved){moved=dragging=true;bar.classList.add('drag')}const w=parseFloat(l.style.width)||0;px=Math.max(0,Math.min(r.width-w-2,v.clientX-r.left-w/2));l.style.transform=`translateX(${px}px)`};
+ const end=v=>{removeEventListener('pointermove',mv);removeEventListener('pointerup',end);removeEventListener('pointercancel',end);bar.classList.remove('press','drag');if(!moved)return;dragging=false;
+  LP[bar.dataset.k]={x:px,w:parseFloat(l.style.width)||0};let best=its[0],bd=1e9;const x=px+LP[bar.dataset.k].w/2;for(const it of its){const d=Math.abs(it.offsetLeft+it.offsetWidth/2-x);if(d<bd){bd=d;best=it}}
+  if(v.type==='pointerup'&&!best.classList.contains('sel'))best.click();if(pend){pend=false}draw()};
+ addEventListener('pointermove',mv);addEventListener('pointerup',end);addEventListener('pointercancel',end)});
+function draw(){if(dragging){pend=true;return}if(adminOk&&location.hash==='#admin'&&document.activeElement?.matches?.('#ed input'))return;const h=location.hash.slice(1);page=['info','draw','sheet','admin'].includes(h)?h:'';if(!page){if(EV[h]){view='table';ev=h}else view=h==='today'?'today':'live'}
+ const nv=$('nav');if(!nv.children.length)nv.innerHTML=['라이브','일정','랭킹'].map(t=>`<a>${t}</a>`).join('');
+ nv.querySelectorAll('a').forEach((x,i)=>{const on=['live','today','table'][i]===view;x.href='#'+['live','today',ev][i];x.classList.toggle('sel',on);on?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current')});
+ $('stamp').textContent=`${M.length}경기 중 ${M.filter(m=>m.cnt).length}경기 종료. `+(at?new Date(at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 업데이트':BASE_AT);
+ const x=$('days')?.scrollLeft;$('app').innerHTML=(demo?'<div class="demo"><span>모의 점수입니다. 실제 경기와 무관하며 이 기기에서만 보입니다.</span><button class="go" data-demo="0">끝내기</button></div>':'')+(sel?panel(sel.g,sel.i):q?found():page==='info'?info():page==='draw'?drawPage():page==='sheet'?sheet():page==='admin'?admin():view==='live'?fav()+home():view==='today'?sched():tables());if(x&&$('days'))$('days').scrollLeft=x;fit();document.querySelectorAll('.lg').forEach(lens)}
+const glide=()=>{const t=document.querySelector('.lg[data-k="ev"]'),tb=document.querySelector('.tabs');if(!t||!tb)return;const y0=scrollY,d=Math.min(t.getBoundingClientRect().top-(tb.offsetHeight+16),document.documentElement.scrollHeight-innerHeight-y0);if(d<4)return;const to=y=>scrollTo({top:y,behavior:'instant'});if(matchMedia('(prefers-reduced-motion:reduce)').matches){to(y0+d);return}const T=1100,c1=.9,c3=c1+1,t0=performance.now();let stop=false;const off=()=>{stop=true};addEventListener('touchstart',off,{once:true,passive:true});addEventListener('wheel',off,{once:true,passive:true});const step=n=>{if(stop)return;const p=Math.min(1,Math.max(0,(n-t0)/T)),e=1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2);to(y0+d*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
+const up=()=>scrollTo(0,Math.min(scrollY,Math.max(0,$('app').getBoundingClientRect().top+scrollY-80)));
+$('app').addEventListener('click',e=>{const d=e.target.closest('[data-d]'),p=e.target.closest('[data-e]');
+ if(d){day=d.dataset.d;draw()}else if(e.target.closest('[data-ev]')){ev=e.target.closest('[data-ev]').dataset.ev;draw();if(!page&&view==='live'&&!sel&&!q)glide()}else if(e.target.closest('[data-refav]'))refav();else if(p){const[g,i]=p.dataset.e.split('|');sel={g,i:+i};seen(g,+i);draw();up()}else if(e.target.closest('[data-demo]'))demoStop();else if(e.target.closest('[data-reload]'))loadWho();else if(e.target.closest('[data-esave]'))edSave();else if(e.target.closest('[data-edel]')){const k=e.target.closest('[data-edel]').dataset.edel,n={...ED};delete n[k];edV=null;edPut(n,EDW,'수정을 지웠습니다.')}else if(e.target.closest('[data-wdadd]')){const w=JSON.parse(JSON.stringify(WD)),a=w[wdG]||(w[wdG]=[]);if(a.includes(+wdI)){edMsg='이미 기권으로 지정된 선수입니다.';draw()}else{a.push(+wdI);edV=null;edPut(ED,w,'기권으로 지정했습니다.')}}else if(e.target.closest('[data-wddel]')){const[g,i]=e.target.closest('[data-wddel]').dataset.wddel.split('|'),w=JSON.parse(JSON.stringify(WD));w[g]=(w[g]||[]).filter(x=>x!==+i);edV=null;edPut(ED,w,'기권을 해제했습니다.')}else if(e.target.closest('[data-regate]'))regate();else if(e.target.closest('[data-back]')){location.hash=view==='table'?ev:view}else if(e.target.closest('[data-x]')){sel=null;q='';$('q').value='';draw();if(!page)up()}});
+$('app').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList?.contains('fv')){e.preventDefault();e.target.click()}});
+$('nav').addEventListener('click',()=>{if(sel||q){sel=null;q='';$('q').value='';draw()}});
+$('q').addEventListener('input',e=>{q=e.target.value.trim();sel=null;draw()});
+$('app').addEventListener('input',e=>{const t=e.target.dataset?.es;if(t&&edV){const[i,j]=t.split('|');edV.s[i][j]=e.target.value.replace(/\D/g,'')}});
+$('app').addEventListener('change',e=>{const id=e.target.id;if(id==='eg'){edG=e.target.value;edK='';edV=null;edMsg=''}else if(id==='ek'){edK=e.target.value;edV=null;edMsg='';edPick()}else if(id==='ew'){if(edV)edV.wo=e.target.value}else if(id==='wg'){wdG=e.target.value;wdI=1}else if(id==='wi'){wdI=+e.target.value;return}else return;draw()});
+addEventListener('hashchange',()=>{sel=null;draw();up()});
+const liveDraw=()=>{if(sel||q||(!page&&view==='live'))draw()};
+setInterval(()=>{if(document.activeElement!==$('q'))liveDraw()},10000);
+function parse(t){const out={},nm='((?!남단|여단|남복|여복|혼복)[가-힣]{2,5}(?:\\s*/\\s*[가-힣]{2,5})?)?',mid='((?:\\d{1,2}:\\d{1,2}[,\\s]*)*)(vs|W/O)?';
+ const re=new RegExp(`(\\d\\d-\\d\\d)\\s+(\\d\\d:\\d\\d)|(남단A|남단B|여단A|여단B|남복|여복|혼복)-(\\d+):(\\d+)\\s+(\\d)\\s*${nm}\\s*${mid}\\s*(\\d)(?!\\d)\\s*${nm}|(남단|여단)\\s*A(\\d)vsB(\\d)\\s+(\\d)\\s*${nm}\\s*${mid}\\s*(\\d)(?!\\d)\\s*${nm}`,'g');
+ let d='',h='',c=0,m;while(m=re.exec(t)){if(m[1]){if(d!==m[1]||h!==m[2])c=0;d=m[1];h=m[2];continue}if(!d)continue;c++;
+  const o=m[3]?3:12,[g,a,b,s,tn,sets,w,r,bn]=m.slice(o,o+9),k=`${g}-${a}-${b}`;if(!(k in BASE))continue;
+  if(m[3]){const A=N[g][a-1][0],B=N[g][b-1][0],z=x=>(x||'').replace(/\s/g,'');if(z(tn)!==B||z(bn)!==A)continue}
+  const fin=Math.max(s,r)===2,ss=sets.replace(/\s+/g,',').replace(/,+/g,',').replace(/^,|,$/g,'');
+  const old=(BASE[k]||'').split('|'),court=/순위/.test(k)?c:(m[3]?c:+old[2]||c);
+  out[k]=[d,h,court,fin?s:'',fin?r:'',fin?ss:'',w==='W/O'?'w':'',m[3]?'':tn||'',m[3]?'':bn||''].join('|')}return out}
+
+$('openup').onclick=()=>{$('up').hidden=!$('up').hidden;if(!$('up').hidden)$('paste').focus()};
+$('save').onclick=async()=>{const p=parse($('paste').value),n=Object.keys(p).length,f=Object.values(p).filter(v=>v.split('|')[3]!=='').length,say=s=>$('msg').textContent=s;
+ if(!n)return say('경기를 찾지 못했습니다. 일정표 전체를 복사했는지 확인해 주세요.');
+ if(!db||!cloud)return say('저장소에 연결되지 않았습니다. Claude에 로그인한 뒤 다시 열어 주세요.');
+ $('save').disabled=true;say('저장 중');
+ try{await db.doc('state/latest').set({m:{...over,...p},at:Date.now()});$('paste').value='';say(`${n}경기를 읽었고, 그중 ${f}경기 결과를 반영했습니다.`)}catch(e){say('저장하지 못했습니다. 편집 권한이 있는지 확인해 주세요.')}
+ $('save').disabled=false};
+
+$('demo').onclick=demoStart;
+build();draw();fitT();
+/* 입장 질문: 기기마다 한 번. 답은 이 기기에 기억하고, 저장소에는 역할·소속·팀·시각만 남긴다 */
+const keep=()=>{try{localStorage.setItem('kbt-who2',JSON.stringify(me))}catch(e){}};
+async function sendWho(){if(!db||!me?.r||me.sent)return;try{await db.doc('who/'+me.id).set({r:me.r,g:me.g||'',t:me.t||'',a:me.a||'',f:me.f||'',v:me.v||{},at:me.at});me.sent=1;keep()}catch(e){}}
+function seen(g,i){if(!me?.r)return;const k=g+'|'+i,d=today();me.vd=me.vd||{};me.v=me.v||{};if(me.vd[k]===d)return;me.vd[k]=d;me.v[k]=(me.v[k]||0)+1;me.sent=0;keep();sendWho()}
+{const G=$('gate'),S=[...$('gs').children],kind=o=>/고$|여상$/.test(o)&&!/금고$/.test(o)?'고등학교':/대$/.test(o)&&o!=='국군체육부대'?'대학교':'실업팀',T={실업팀:new Set,고등학교:new Set,대학교:new Set};
+ for(const g in N)for(const p of N[g])for(const o of p[1].split('/'))T[kind(o)].add(o);
+ const AR=['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'],J=['역할','소속','관심 선수'];
+ let st=0,one=false,A={r:'',g:'',t:'',a:''};
+ const p0=()=>`<h2>어떤 분이신가요?</h2><p>세 번만 누르면 됩니다.</p><div class="go1">${['선수','코칭 스태프','관계자','동호인'].map(x=>`<button data-r="${x}">${x}</button>`).join('')}</div>`;
+ const p1=()=>A.r==='동호인'?`<h2>어느 지역에서 운동하시나요?</h2><p>동호인</p><div class="go3">${AR.map(x=>`<button data-a="${x}">${x}</button>`).join('')}</div>`:`<h2>소속을 골라 주세요</h2><p>${A.r}</p><div class="gc">${['실업팀','고등학교','대학교'].map(x=>`<button data-g="${x}" aria-pressed="${x===A.g}">${x}</button>`).join('')}</div>${A.r==='관계자'?`<div class="gc gc2">${['협회/연맹','가족'].map(x=>`<button data-o="${x}">${x}</button>`).join('')}</div>`:''}${A.g?`<div class="${A.g==='실업팀'?'go3':'go2'} cas" id="gt2">${[...[...T[A.g]].sort((a,b)=>a.localeCompare(b,'ko')),].map((x,i)=>`<button data-t="${x}" style="animation-delay:${i*22}ms">${x}</button>`).join('')}</div>`:''}`;
+ const fitB=()=>{const L=$('gt2');if(!L)return;for(const b of L.children){let f=15;b.style.fontSize='';while(b.scrollWidth>b.clientWidth&&f>10){f-=.5;b.style.fontSize=f+'px'}}};
+ const p2=()=>`<h2>관심 선수</h2><p>이름을 두 글자만 쳐도 목록이 뜹니다.</p><input id="gq" type="search" enterkeyhint="search" autocomplete="off" placeholder="선수 이름" aria-label="관심 선수 이름"><div class="gl" id="gl" aria-live="polite"></div>`;
+ const hits=v=>{const k=z(v);if([...k].length<2)return'';const L=E.filter(e=>z(e.n).includes(k)||z(e.o).includes(k)).slice(0,40);return L.length?L.map(e=>`<button data-f="${e.g}|${e.i}"><span>${esc(e.n)}</span><small>${esc(e.o)}</small><i>${lab({g:e.g})}</i></button>`).join(''):'<p>찾는 선수가 없습니다. 이름을 다시 확인해 주세요.</p>'};
+ const show=()=>{$('gj').innerHTML=J.map((t,i)=>`<li class="${i<st?'ok':i===st?'on':''}"${i===st?' aria-current="step"':''}>${t}</li>`).join('');$('gs').style.transform=`translateX(${-st*100}%)`;$('gb').hidden=one||st===0;S.forEach((x,i)=>{x.inert=i!==st})};
+ const go=n=>{st=n;if(n===0)S[0].innerHTML=p0();if(n===1){S[1].innerHTML=p1();S[1].scrollTop=0;fitB()}if(n===2){S[2].innerHTML=p2();S[2].scrollTop=0}show()};
+ const fin=f=>{const a=new Uint8Array(9);crypto.getRandomValues(a);const id=me?.id||[...a].map(x=>x.toString(36)).join('');me=one&&me?.r?{...me,f,sent:0}:{...(me||{}),r:A.r,g:A.r==='동호인'?'':A.g,t:A.t,a:A.a,f,at:Date.now(),id,sent:0};keep();G.hidden=true;sendWho();draw()};
+ G.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const d=b.dataset;if(b.id==='gb'){go(st-1)}else if(d.r){A={r:d.r,g:'',t:'',a:''};go(1)}else if(d.g){A.g=d.g;S[1].innerHTML=p1();fitB()}else if(d.t){A.t=d.t;go(2)}else if(d.o){A.g='';A.t=d.o;go(2)}else if(d.a){A.a=d.a;go(2)}else if(d.f){fin(d.f)}});
+ G.addEventListener('input',e=>{if(e.target.id==='gq')$('gl').innerHTML=hits(e.target.value)});
+ const open=(n,o)=>{one=o;S.forEach(x=>x.innerHTML='');G.hidden=false;go(n)};
+ regate=()=>open(0,false);refav=()=>open(2,true);
+ if(!me?.r)regate();else if(!me.f)refav()}
+/* 관리자: 입장 통계. 실제 열람 권한은 저장소 규칙(소유자·편집자)으로 막는다 */
+let rows=null,adminMsg='';
+async function loadWho(){adminMsg='불러오는 중입니다.';draw();try{if(!db)throw 0;const s=await db.collection('who').get();rows=s.docs.map(d=>d.data());adminMsg=''}catch(e){rows=null;adminMsg='입장 통계는 아직 웹앱에 연결되지 않았습니다.'}draw()}
+const GS=['남단A','남단B','여단A','여단B','남복','여복','혼복'],fv2=v=>{const[a,b,t,w]=String(v).split('|');return w==='w'?`부전승 ${a}:${b}`:`${a}:${b}${t?` (${t.replace(/,/g,', ')})`:''}`},mv2=m=>`${m.s}|${m.r}|${m.sets.map(x=>x.join(':')).join(',')}|${m.wo?'w':''}`;
+function edPick(){const L=M.filter(m=>m.g===edG&&!m.po);if(!L.some(m=>m.k===edK)){const t=today();edK=(L.find(m=>!m.off&&m.d<=t)||L.find(m=>!m.off)||L[0]||{}).k||''}const m=by[edK];if(!m){edV=null;return}const cur=ED[edK]||(m.done&&!m.off&&!m.wdx?mv2(m):''),[a,b,t,w]=String(cur).split('|'),st=(t||'').split(',').filter(Boolean).map(x=>x.split(':'));edV={s:[0,1,2].map(i=>st[i]?[st[i][0],st[i][1]]:['','']),wo:w==='w'?(+a>+b?'t':'b'):''}}
+function editor(){if(!edV||!by[edK]||by[edK].g!==edG)edPick();const L=M.filter(m=>m.g===edG&&!m.po),m=by[edK],opt=(v,t,c)=>`<option value="${v}"${v===c?' selected':''}>${t}</option>`,stt=x=>x.off?`협회 ${x.s}:${x.r}`:x.wdx?'기권 부전':x.ed?`수정 ${x.s}:${x.r}`:x.pv?`라이브 ${x.s}:${x.r}`:'미입력';
+ const eds=Object.keys(ED).filter(k=>by[k]).sort(),wl=GS.flatMap(g=>(WD[g]||[]).map(i=>[g,i]));
+ return `<h3>경기 결과 수정</h3><div class="tb edb" id="ed"><label>종목<select id="eg">${GS.map(g=>opt(g,lab({g}),edG)).join('')}</select></label><label>경기<select id="ek">${L.map(x=>opt(x.k,`${+x.d.slice(3)}일 ${x.t} · ${esc(x.top)} - ${esc(x.bot)} · ${stt(x)}`,edK)).join('')}</select></label>
+${!m||!edV?'':m.off?`<p class="note">협회 기록 <b>${fv2(mv2(m))}</b>이 있어 수정할 수 없습니다.</p>`:m.wdx?'<p class="note">기권 선수의 경기라 부전으로 처리됩니다. 바꾸려면 아래에서 기권을 해제하세요.</p>':`<div class="eds"><b>${nm(m.top)}</b><span></span><b>${nm(m.bot)}</b>${[0,1,2].map(i=>`<input inputmode="numeric" maxlength="2" data-es="${i}|0" value="${esc(edV.s[i][0])}" aria-label="${i+1}게임 ${esc(m.top)} 점수"><span>${i+1}게임</span><input inputmode="numeric" maxlength="2" data-es="${i}|1" value="${esc(edV.s[i][1])}" aria-label="${i+1}게임 ${esc(m.bot)} 점수">`).join('')}</div>
+<label>부전승<select id="ew">${opt('','없음',edV.wo)}${opt('t',esc(m.top)+' 부전승',edV.wo)}${opt('b',esc(m.bot)+' 부전승',edV.wo)}</select></label>
+<div class="edr"><button class="go" data-esave="1">저장</button>${ED[edK]?`<button class="cl" data-edel="${edK}" style="float:none">수정 지우기</button>`:''}</div>`}
+<p class="note" role="status">${esc(edMsg)}</p></div>
+${eds.length?`<div class="tb"><ul class="ul">${eds.map(k=>{const x=by[k];return `<li><b>${lab(x)}</b> ${esc(x.top)} - ${esc(x.bot)}<br>${fv2(ED[k])} · ${x.off?(x.edc?`<b class="bad">협회 기록 ${x.s}:${x.r}과 달라 적용되지 않습니다</b>`:'협회 기록과 같습니다'):'적용 중'} <button class="cl" data-edel="${k}" style="float:none">지우기</button></li>`}).join('')}</ul></div>`:''}
+<h3>기권 선수</h3><div class="tb edb"><label>종목<select id="wg">${GS.map(g=>opt(g,lab({g}),wdG)).join('')}</select></label><label>선수<select id="wi">${N[wdG].map((p,i)=>opt(String(i+1),`${i+1} ${esc(p[0])}`,String(wdI))).join('')}</select></label><div class="edr"><button class="go" data-wdadd="1">기권 지정</button></div></div>
+${wl.length?`<div class="tb"><ul class="ul">${wl.map(([g,i])=>`<li><b>${lab({g})}</b> ${esc(N[g][i-1][0])} <button class="cl" data-wddel="${g}|${i}" style="float:none">해제</button></li>`).join('')}</ul></div>`:'<p class="note">기권 선수가 없습니다.</p>'}
+<p class="note">기권 선수의 경기는 랭킹 집계에서 빠지고, 남은 경기는 부전으로 처리됩니다.</p>`}
+async function edPut(m,wd,ok){if(!db){edMsg='저장소에 연결되지 않았습니다.';draw();return}try{await db.doc('state/edit').set({m,wd,at:Date.now()});ED=m;EDW=wd;edMsg=ok;build()}catch(e){edMsg='저장하지 못했습니다. 감독님 계정으로 연 화면에서만 저장됩니다.'}draw()}
+function edSave(){const m=by[edK];if(!m||!edV)return;let v;if(edV.wo)v=edV.wo==='t'?'2|0||w':'0|2||w';else{const st=edV.s.filter(x=>x[0]!==''||x[1]!=='');let A=0,B=0;for(const[i,x]of st.entries()){const a=+x[0],b=+x[1];if(x[0]===''||x[1]===''||!Number.isInteger(a)||!Number.isInteger(b)){edMsg=`${i+1}게임 점수를 양쪽 모두 숫자로 넣어 주세요.`;draw();return}if(A>1||B>1){edMsg='이미 승부가 난 뒤의 게임이 들어 있습니다.';draw();return}if(won(a,b))A++;else if(won(b,a))B++;else{edMsg=`${i+1}게임 ${a}:${b}은 끝난 점수가 아닙니다. 15점 이상에 2점 차, 또는 21점이어야 합니다.`;draw();return}}
+  if(!(A>1||B>1)){edMsg='한쪽이 두 게임을 이겨야 저장됩니다.';draw();return}v=`${A}|${B}|${st.map(x=>+x[0]+':'+ +x[1]).join(',')}|`}
+ if(m.off){const[a,b]=v.split('|');edMsg=m.s===+a&&m.r===+b?'협회 기록과 같아 저장할 필요가 없습니다.':`협회 기록 ${fv2(mv2(m))}과 달라 저장할 수 없습니다.`;draw();return}
+ edPut({...ED,[edK]:v},EDW,`저장했습니다. ${m.top} - ${m.bot} ${fv2(v)}`)}
+function admin(){if(!adminOk)return `<div class="pp">${CL}<h2>관리자</h2><p class="org">관리자 계정으로 로그인하세요.</p><p><button class="go" data-glogin="1">Google로 로그인</button></p><p class="note" role="status">${adminMsg}</p></div>`;
+ const R=(rows||[]).map(x=>({...x,r:/^코칭/.test(x.r)?'코칭 스태프':x.r,g:x.g==='실업'?'실업팀':x.g})),n=(r,g)=>R.filter(x=>x.r===r&&(g===undefined||x.g===g)).length,G=['실업팀','고등학교','대학교'],tm=t=>new Date(t).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});
+ const tc={};R.forEach(x=>{if(x.t)tc[x.t]=(tc[x.t]||0)+1});const tl=Object.entries(tc).sort((a,b)=>b[1]-a[1]);
+ return `<div class="pp">${CL}<h2>관리자</h2>${editor()}<h2 style="margin-top:48px">입장 통계</h2><p class="org">${adminMsg||`응답 ${R.length}건`}</p><button class="go" data-reload="1" style="margin-top:12px">새로 고침</button> <button class="cl" data-regate="1" style="float:none;margin-top:12px">입장 화면 다시 보기</button>
+<h3>관심 선수와 열람</h3>${(()=>{const F={},V={};R.forEach(x=>{if(x.f)F[x.f]=(F[x.f]||0)+1;for(const k in x.v||{})V[k]=(V[k]||0)+(+x.v[k]||0)});const K=[...new Set([...Object.keys(F),...Object.keys(V)])].filter(k=>{const[g,i]=k.split('|');return N[g]&&N[g][i-1]}).sort((a,b)=>(F[b]||0)-(F[a]||0)||(V[b]||0)-(V[a]||0));return K.length?`<div class="tb"><table class="st ad"><thead><tr><th></th><th>선수</th><th>관심</th><th>열람</th></tr></thead><tbody>${K.slice(0,60).map(k=>{const[g,i]=k.split('|');return `<tr><td></td><td>${esc(N[g][i-1][0])} <small>${lab({g})}</small></td><td>${F[k]||0}</td><td>${V[k]||0}</td></tr>`}).join('')}</tbody></table></div><p class="note">관심은 입장할 때 고른 수, 열람은 선수 화면을 연 수입니다. 열람은 기기마다 하루 한 번만 셉니다.</p>`:'<p class="note">아직 관심 선수를 고른 응답이 없습니다.</p>'})()}
+<h3>동호인 지역</h3>${(()=>{const C={};R.forEach(x=>{if(x.a)C[x.a]=(C[x.a]||0)+1});const L=Object.entries(C).sort((a,b)=>b[1]-a[1]);return L.length?`<div class="tb"><dl class="kv">${L.map(([t,c])=>`<dt>${esc(t)}</dt><dd>${c}</dd>`).join('')}</dl></div>`:'<p class="note">아직 지역을 고른 응답이 없습니다.</p>'})()}
+<h3>역할과 소속</h3><div class="tb"><table class="st ad"><thead><tr><th></th><th>역할</th>${G.map(g=>`<th>${g}</th>`).join('')}<th>합계</th></tr></thead><tbody>${['선수','코칭 스태프'].map(r=>`<tr><td></td><td>${r}</td>${G.map(g=>`<td>${n(r,g)}</td>`).join('')}<td>${n(r)}</td></tr>`).join('')}${['관계자','동호인'].map(r=>`<tr><td></td><td>${r}</td><td></td><td></td><td></td><td>${n(r)}</td></tr>`).join('')}</tbody></table></div>
+<h3>팀별</h3>${tl.length?`<div class="tb"><dl class="kv">${tl.map(([t,c])=>`<dt>${esc(t)}</dt><dd>${c}</dd>`).join('')}</dl></div>`:'<p class="note">아직 팀을 고른 응답이 없습니다.</p>'}
+<h3>최근 응답</h3>${R.length?`<div class="tb"><ul class="ul">${[...R].sort((a,b)=>b.at-a.at).slice(0,30).map(x=>`<li>${esc(tm(x.at))} <b>${esc(x.r)}</b> ${esc([x.g,x.t].filter(Boolean).join(' '))}</li>`).join('')}</ul></div>`:'<p class="note">아직 응답이 없습니다.</p>'}</div>`}
+document.addEventListener('click',async e=>{if(!e.target.closest('[data-glogin]'))return;adminMsg='로그인 중입니다.';draw();try{await window.kbtLogin();adminOk=true;adminMsg='';loadWho()}catch(e){adminMsg=e&&e.message==='no-admin'?'이 계정에는 관리자 권한이 없습니다.':'로그인하지 못했습니다. 사파리나 크롬에서 다시 시도해 주세요.';draw()}});
+/* 열려 있는 기록판이 끝난 경기와 실제 코트를 저장한다(쓰기 권한이 있는 사람의 화면에서만 성공) */
+let capBusy=false,capOff=false;
+async function capture(){if(!db||demo||capBusy||capOff||!live||Date.now()-live.at>6e5)return;const nv={},nc={};
+ for(const x of live.c||[]){const y=dec(x),n=parseInt(x.n);if(!y.m)continue;if(y.end){const v=endVal(y);if(SV[y.m.k]!==v)nv[y.m.k]=v}if(n&&+CT[y.m.k]!==n)nc[y.m.k]=n}
+ capBusy=true;try{if(pvOk&&Object.keys(nv).length){const m={...SV,...nv};await db.doc('state/prov').set({m});SV=m}
+  if(ctOk&&Object.keys(nc).length){const m={...CT,...nc};await db.doc('state/courts').set({m});CT=m}}catch(e){capOff=true}capBusy=false}
+if(window.claude?.use)claude.use('db').then(d=>{if(!d)return;db=d;sendWho();
+ d.doc('state/latest').onSnapshot(s=>{if(!s.metadata?.fromCache)cloud=true;if(!s.exists)return;const v=s.data();over=v.m||{};at=v.at||0;build();draw()},()=>{});
+ d.doc('state/edit').onSnapshot(s=>{const v=s.exists?s.data():{};ED=v.m||{};EDW=v.wd||null;build();draw()},()=>{});
+  d.doc('state/prov').onSnapshot(s=>{if(!s.metadata?.fromCache)pvOk=true;SV=s.exists?s.data().m||{}:{};PV={...PV,...SV};build();draw();capture()},()=>{});
+ d.doc('state/courts').onSnapshot(s=>{if(!s.metadata?.fromCache)ctOk=true;CT=s.exists?s.data().m||{}:{};build();draw();capture()},()=>{});
+ d.doc('state/live').onSnapshot(s=>{live=s.exists?s.data():null;if(!demo)track(live?.c||[]);liveDraw();capture()},()=>{})}).catch(()=>{});
+}
+</script></body></html>
