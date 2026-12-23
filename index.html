@@ -186,7 +186,8 @@ const open=()=>p||(p=Promise.all([import(V+'firebase-app.js'),import(V+'firebase
 const conv=(k,v)=>{if(!v||typeof v.j!=='string')return null;let o;try{o=JSON.parse(v.j)}catch(e){return null}return k==='live'?{c:o,at:v.at||0}:k==='edit'?{m:o.m||{},wd:o.wd||null,at:v.at||0}:{m:o,at:v.at||0}};
 const no=()=>Promise.reject(Error('read-only'));
 window.kbtLogin=async()=>{const{d,A,r,au}=await open();if(!au.currentUser)await A.signInWithPopup(au,new A.GoogleAuthProvider());try{await d.set(d.ref(r,'pub/admin'),{at:Date.now()})}catch(e){await A.signOut(au).catch(()=>{});throw Error('no-admin')}};
-window.claude={use:async n=>{if(n!=='db')return null;const{d,r}=await open();return{collection:()=>({get:no}),doc:path=>{const[c,k]=path.split('/');return{
+const lean=v=>{const o={};for(const k of['r','g','t','a','f'])if(typeof v[k]==='string'&&v[k])o[k]=v[k].slice(0,30);o.at=+v.at||Date.now();const w={};for(const k in v.v||{})if(+v.v[k]>0&&!/[.$#\[\]\/]/.test(k))w[k]=+v.v[k];if(Object.keys(w).length)o.v=w;return o};
+window.claude={use:async n=>{if(n!=='db')return null;const{d,r}=await open();return{collection:c=>({get:async()=>{if(c!=='who')throw Error('read-only');const s=await d.get(d.ref(r,'who')),v=s.val()||{};return{docs:Object.keys(v).map(k=>({data:()=>({g:'',t:'',a:'',f:'',v:{},...v[k]})}))}}}),doc:path=>{const[c,k]=path.split('/');if(c==='who')return{set:v=>d.set(d.ref(r,'who/'+k),lean(v))};return{
  set:v=>c==='state'&&k==='edit'?d.set(d.ref(r,'pub/edit'),{j:JSON.stringify({m:v.m||{},wd:v.wd||null}),at:v.at||Date.now()}):no(),get:async()=>({exists:false,data:()=>null}),
  onSnapshot:(cb,er)=>{if(c!=='state')return;d.onValue(d.ref(r,'pub/'+k),s=>{const v=conv(k,s.val());cb({exists:!!v,data:()=>v,metadata:{fromCache:false}})},e=>er&&er(e))}}}}}};})();
 </script>
@@ -848,7 +849,7 @@ function seen(g,i){if(!me?.r)return;const k=g+'|'+i,d=today();me.vd=me.vd||{};me
  if(!me?.r)regate();else if(!me.f)refav()}
 /* 관리자: 입장 통계. 실제 열람 권한은 저장소 규칙(소유자·편집자)으로 막는다 */
 let rows=null,adminMsg='';
-async function loadWho(){adminMsg='불러오는 중입니다.';draw();try{if(!db)throw 0;const s=await db.collection('who').get();rows=s.docs.map(d=>d.data());adminMsg=''}catch(e){rows=null;adminMsg='입장 통계는 아직 웹앱에 연결되지 않았습니다.'}draw()}
+async function loadWho(){adminMsg='불러오는 중입니다.';draw();try{if(!db)throw 0;const s=await db.collection('who').get();rows=s.docs.map(d=>d.data());adminMsg=''}catch(e){rows=null;adminMsg='통계를 읽지 못했습니다. 관리자 계정으로 로그인했는지 확인해 주세요.'}draw()}
 const GS=['남단A','남단B','여단A','여단B','남복','여복','혼복'],fv2=v=>{const[a,b,t,w]=String(v).split('|');return w==='w'?`부전승 ${a}:${b}`:`${a}:${b}${t?` (${t.replace(/,/g,', ')})`:''}`},mv2=m=>`${m.s}|${m.r}|${m.sets.map(x=>x.join(':')).join(',')}|${m.wo?'w':''}`;
 function edPick(){const L=M.filter(m=>m.g===edG&&!m.po);if(!L.some(m=>m.k===edK)){const t=today();edK=(L.find(m=>!m.off&&m.d<=t)||L.find(m=>!m.off)||L[0]||{}).k||''}const m=by[edK];if(!m){edV=null;return}const cur=ED[edK]||(m.done&&!m.off&&!m.wdx?mv2(m):''),[a,b,t,w]=String(cur).split('|'),st=(t||'').split(',').filter(Boolean).map(x=>x.split(':'));edV={s:[0,1,2].map(i=>st[i]?[st[i][0],st[i][1]]:['','']),wo:w==='w'?(+a>+b?'t':'b'):''}}
 function editor(){if(!edV||!by[edK]||by[edK].g!==edG)edPick();const L=M.filter(m=>m.g===edG&&!m.po),m=by[edK],opt=(v,t,c)=>`<option value="${v}"${v===c?' selected':''}>${t}</option>`,stt=x=>x.off?`협회 ${x.s}:${x.r}`:x.wdx?'기권 부전':x.ed?`수정 ${x.s}:${x.r}`:x.pv?`라이브 ${x.s}:${x.r}`:'미입력';
