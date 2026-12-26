@@ -173,12 +173,17 @@ body::before{position:fixed;inset:0;height:auto;background:var(--grain),radial-g
 .gl button small{grid-column:1;font-size:13px;font-weight:500;color:var(--dim)}.gl button i{grid-column:2;grid-row:1/3;font-style:normal;font-size:13px;font-weight:500;color:var(--dim)}
 .gn{margin:0;padding:8px 16px 0;font-size:13px;color:var(--dim);text-align:center}
 @media(prefers-reduced-motion:reduce){.gs{transition:none}}
-.fv{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;align-items:center;width:100%;margin-top:16px;padding:12px 16px;border-radius:16px;border:1px solid rgba(255,255,255,.26);background:rgba(0,0,0,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);-webkit-backdrop-filter:blur(7px) saturate(175%);backdrop-filter:blur(7px) saturate(175%);color:var(--ink);text-align:left;cursor:pointer}
-.fv span{font-size:13px;color:var(--dim)}.fv b{grid-column:1;font-size:18px;line-height:1.25}.fv b small{font-size:13px;font-weight:500;color:var(--dim);margin-left:6px}
-.fv em{grid-column:2;grid-row:1/4;font:400 34px/1 var(--en);font-style:normal;text-align:right}.fv em small{font:700 13px var(--kr);margin-left:2px}
-.fv u{grid-column:1;text-decoration:none;font-size:15px;color:var(--dim);margin-top:4px}.fv u b{font-size:15px;color:var(--hot)}
-.fv span{display:flex;align-items:center;gap:10px;margin-bottom:6px}.fvc{flex:none;display:inline-grid;place-items:center;width:24px;height:24px;padding:0;border-radius:999px;border:1px solid var(--w24);background:rgba(0,0,0,.1);color:var(--ink);position:relative}.fvc+.fvc{margin-right:2px}.fvc::after{content:'';position:absolute;inset:-5px}
-.fvon{display:block;margin:16px 0 0 auto;min-height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--w24);background:rgba(0,0,0,.1);color:var(--dim);font:500 13px var(--kr)}
+.cs{margin-top:8px;padding:14px 16px 12px;border-radius:16px;background:var(--glass);border:1px solid var(--edge);box-shadow:var(--lift)}
+.cs-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.cs-top b{font-size:18px;font-weight:900}.cs-top small{font-size:13px;color:var(--dim);white-space:nowrap}.cs-say{margin-top:8px;font-size:15px;color:var(--dim)}
+.cs-rows{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;align-items:center;margin-top:12px;padding-top:14px;border-top:1px solid var(--line)}
+.cs-rows .k{font-weight:700;font-size:15px;white-space:nowrap}.cs-rows .bar{height:8px;border-radius:999px;background:var(--w10);overflow:hidden;display:flex}.cs-rows .bar i{display:block;height:100%}.cs-rows .bar .in{background:var(--hot)}.cs-rows .bar .tie{background:repeating-linear-gradient(135deg,var(--r55) 0 3px,rgba(217,35,28,.18) 3px 6px)}
+.cs-rows .v{font-size:15px;font-weight:700;text-align:right;white-space:nowrap}.cs-rows .out{color:var(--dim);font-weight:500}.cs-rows .d{grid-column:1/-1;text-align:right;font-size:13px;color:var(--dim);margin:2px 0 12px;min-height:1px}.cs-rows .d b{color:var(--ink);font-weight:700}.cs-rows .d:last-child{margin-bottom:2px}
+.cs-key{margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}.cs-key h4{margin:0 0 4px;font-size:13px;font-weight:500;color:var(--dim)}.cs-key ul{list-style:none;margin:0;padding:0}.cs-key li{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:15px;padding:5px 0}.cs-key li b{font-weight:700}.cs-key li small{color:var(--dim);font-size:13px;white-space:nowrap}
+.note.csf{font-size:13px;margin-top:10px}
+.csb{display:flex;align-items:center;gap:12px;min-height:56px;margin-top:16px;padding:0 18px 0 16px;border-radius:16px;border:1px solid rgba(255,255,255,.26);background:linear-gradient(to left,var(--red),var(--r55) 34%,rgba(217,35,28,.14) 70%,rgba(217,35,28,0)),rgba(0,0,0,.1);box-shadow:inset 0 1px 0 rgba(255,255,255,.3);-webkit-backdrop-filter:blur(7px) saturate(175%);backdrop-filter:blur(7px) saturate(175%);font-weight:700;font-size:16px;color:var(--ink);text-decoration:none}.csb svg{flex:none;width:26px;height:26px}.csb i{margin-left:auto;width:8px;height:8px;border:solid var(--ink);border-width:0 2px 2px 0;transform:rotate(-45deg)}
+.pp h3 small{font-weight:500;font-size:13px;color:var(--dim);margin-left:4px}
+.st.cv th:nth-child(3),.st.cv th:nth-child(4),.st.cv td:nth-child(3),.st.cv td:nth-child(4){width:26px;padding-left:0;padding-right:0;text-align:center;font-variant-numeric:tabular-nums}.st.cv td:nth-child(3){color:var(--hot);font-weight:900;font-size:18px}.st.cv td:first-child,.st.cv th:first-child{width:26px;padding-left:0;padding-right:0}
+.st.cv th:last-child{text-align:right}.st.cv td.vv{width:1%;white-space:nowrap;padding-left:8px;font-size:13px;font-weight:700;text-align:right}.st.cv td.vv.no{color:var(--dim);font-weight:500}.st.cv td.vv.ok{color:var(--hot)}
 </style>
 <div class="gate" id="gate" hidden role="dialog" aria-modal="true" aria-label="입장 질문"><div class="gw"><div class="gh"><button id="gb" aria-label="이전 단계" hidden></button><ol class="gj" id="gj"></ol></div><div class="gv"><div class="gs" id="gs"><section></section><section></section><section></section></div></div></div></div>
 <main class="w" id="app"></main>
@@ -287,8 +292,8 @@ function sheet(){const ms=M.filter(m=>m.d===day),ts=[...new Set(ms.map(m=>m.t))]
 function sched(){const G={};M.filter(m=>m.d===day).forEach(m=>(G[m.t]??=[]).push(m));
  return chips()+Object.keys(G).map(t=>sh(t,G[t].length+'경기')+list(G[t].map(m=>mCard(m)))).join('')}
 let dayC='',AR={};const WD0={남복:[7,8],여단A:[5],여단B:[4,10]};
-/* 협회 리그표에서 0승 0패에 순위가 없는 선수는 기권으로 본다(다른 선수가 모두 2경기 이상 치른 조만) */
-const wdAuto=()=>{const o={};for(const g in N){const a=AR[g],x=new Set(WD0[g]||[]);if(a&&a.length===N[g].length&&a.every(v=>v)){const z0=a.map((v,i)=>v[0]+v[1]+v[2]===0?i+1:0).filter(Boolean),rest=a.filter(v=>v[0]+v[1]>0);if(z0.length&&z0.length<=3&&rest.length===a.length-z0.length&&rest.every(v=>v[0]+v[1]>=2))z0.forEach(i=>x.add(i))}if(x.size)o[g]=[...x].sort((p,q)=>p-q)}return o};let regate=null,refav=null,me=null,adminOk=false,WD=WD0,ED={},EDW=null,edG='남단A',edK='',edV=null,edMsg='',wdG='남단A',wdI=1;try{me=JSON.parse(localStorage.getItem('kbt-who2'))}catch(e){}
+/* 협회 리그표에서 순위가 없는(0) 선수는 기권으로 본다. 3명까지, 나머지 선수가 모두 순위가 있고 2경기 이상 치렀으며, 순위 없는 선수의 경기 수가 나머지 누구보다 적을 때만(협회가 기권 선수의 경기를 다 빼기 전에는 0승 1패처럼 남아 있을 수 있다) */
+const wdAuto=()=>{const o={};for(const g in N){const a=AR[g],x=new Set(WD0[g]||[]);if(a&&a.length===N[g].length&&a.every(v=>v)){const n=v=>+v[0]+ +v[1],z0=a.map((v,i)=>+v[2]===0?i+1:0).filter(Boolean),rest=a.filter(v=>+v[2]>0),mn=Math.min(...rest.map(n));if(z0.length&&z0.length<=3&&rest.length&&mn>=2&&z0.every(i=>n(a[i-1])<mn))z0.forEach(i=>x.add(i))}if(x.size)o[g]=[...x].sort((p,q)=>p-q)}return o};let regate=null,refav=null,me=null,adminOk=false,WD=WD0,ED={},EDW=null,edG='남단A',edK='',edV=null,edMsg='',wdG='남단A',wdI=1;try{me=JSON.parse(localStorage.getItem('kbt-who2'))}catch(e){}
 function rank(g,bf){const X=WD[g]||[],S=N[g].map((p,i)=>({i:i+1,n:p[0],o:p[1],w:0,l:0,gw:0,gl:0,gd:0,pd:0,wd:X.includes(i+1)}));
  for(const m of M)if(m.g===g&&m.cnt&&!(bf&&m.d>=bf)&&!X.includes(m.a)&&!X.includes(m.b)){const T=S[m.b-1],B=S[m.a-1],x=m.s>m.r;(x?T:B).w++;(x?B:T).l++;T.gd+=m.s-m.r;B.gd-=m.s-m.r;T.gw+=m.s;T.gl+=m.r;B.gw+=m.r;B.gl+=m.s;const p=m.sets.reduce((z,s)=>z+s[0]-s[1],0);T.pd+=p;B.pd-=p}
  const h=(x,y)=>{const m=by[`${g}-${Math.min(x.i,y.i)}-${Math.max(x.i,y.i)}`];if(!m||!m.cnt||(bf&&m.d>=bf))return 0;const hi=m.s>m.r;return (x.i>y.i)===hi?-1:1};
@@ -303,13 +308,92 @@ function table(g,cut){const X=WD[g]||[],ds=[...new Set(M.filter(m=>m.g===g&&m.cn
 function cross(g){const P=N[g];return `<h3>${g.length>2?g[2]+'조 ':''}대진표</h3><div><table class="x" style="--n:${P.length}"><tr><th>선수</th>${P.map((p,i)=>`<th title="${p[0]}">${i+1}</th>`).join('')}</tr>${P.map((p,i)=>`<tr><th><i>${i+1}</i><span>${p[0].replace('/','<br>')}</span></th>${P.map((_,j)=>{if(i===j)return'<td class="z"></td>';const a=Math.min(i,j)+1,b=Math.max(i,j)+1,m=by[`${g}-${a}-${b}`];if(!m)return'<td></td>';if(!m.done)return`<td class="n1">${+m.d.slice(3)}</td>`;const me=i>j?m.s:m.r,ot=i>j?m.r:m.s;return`<td class="${me>ot?'w1':'l1'}">${me}:${ot}</td>`}).join('')}</tr>`).join('')}</table></div>`}
 
 function tables(){const e=EV[ev];return `<div class="lg" data-k="ev">${Object.entries(EV).map(([k,v])=>`<a href="#${k}"${k===ev?' aria-current="page" class="sel"':''}>${v.t}</a>`).join('')}</div><h2>${e.h}</h2><p class="desc">${e.n}<br>빨간 줄은 현재 선발권. 선수를 누르면 전적이 열립니다.</p>${e.g.map(g=>table(g,e.cut)).join('')}<h2>리그 대진</h2><p class="note">가로줄 선수 기준 게임 스코어입니다. 빨간 칸이 승, 파란 칸이 패, 흐린 숫자는 경기 예정일입니다.</p>${e.g.map(cross).join('')}`}
-function fav(){if(!me?.f)return'';if(me.fo)return`<button class="fvon" data-favon="1">관심 선수 보기</button>`;const[g,x]=me.f.split('|'),i=+x,p=N[g]&&N[g][i-1];if(!p)return'';const R=rank(g),pos=R.findIndex(q=>q.i===i),r=R[pos],ms=M.filter(m=>m.g===g&&(m.a===i||m.b===i)),lc=courts().find(c=>!c.end&&c.m&&ms.includes(c.m)),nx=ms.find(m=>!m.done),op=m=>esc(m.a===i?N[g][m.b-1][0]:N[g][m.a-1][0]);
- return `<div class="fv" data-e="${g}|${i}" role="button" tabindex="0" aria-label="${esc(p[0])} 전적 보기"><span><button class="fvc" data-refav="1" aria-label="관심 선수 바꾸기"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 5h10M9.5 2.5 12 5 9.5 7.5M14 11H4M6.5 8.5 4 11l2.5 2.5"/></svg></button><button class="fvc" data-favoff="1" aria-label="관심 선수 끄기"><svg viewBox="0 0 16 16" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>관심 선수 · ${lab({g})}</span><b>${esc(p[0])}<small>${esc(p[1])}</small></b><em>${r.wd?'-':r.rk}<small>${r.wd?'':'위'}</small></em><u>${r.wd?'기권':`${r.w}승 ${r.l}패 · 승률 ${r.w+r.l?Math.round(100*r.w/(r.w+r.l))+'%':'-'}`}${lc?` · <b>지금 ${esc(lc.n)}코트 경기 중</b>`:''}</u></div>`}
+/*CS-ENGINE-START*/
+/* 경우의 수 계산. 남은 경기의 승패를 모두 열어 선수별로 센다.
+   S={n,W,GD,H,rem,zones}: 선수 n명(0부터), 지금 승수 W, 게임 득실 GD, 맞대결 H[i][j](1 승, -1 패, 0 아직), 남은 경기 rem=[[a,b]], 순위선 zones.
+   only: 한 선수만 계산할 때 그 번호(경기별 통계도 낸다), 전체면 -1.
+   리그가 끝났을 때 순위는 승수, 두 명 동률은 맞대결, 세 명 이상은 게임 득실 순. 게임 득실은 남은 경기마다 승 +1~+2, 패 -2~-1 범위로 본다.
+   s=내가 2:1 로 이기고 0:2 로 지는 가장 나쁜 경우에도 순위선 안, a=2:0 승·1:2 패일 때 가능, b=2:1 승·1:2 패일 때 가능 */
+function csNew(S,only){const n=S.n,m=S.rem.length,nz=S.zones.length,r=new Int8Array(n),vs=new Int8Array(n*n).fill(-1),wins=Int8Array.from(S.W),ra=new Int8Array(m),rb=new Int8Array(m);
+ S.rem.forEach(([a,b],j)=>{ra[j]=a;rb[j]=b;r[a]++;r[b]++;vs[a*n+b]=j;vs[b*n+a]=j;wins[b]++});
+ let km=1;for(let p=0;p<n;p++)if(r[p]+1>km)km=r[p]+1;const sz=n*nz*km;
+ return {S,n,m,nz,r,vs,wins,ra,rb,km,only,i:0,N:2**m,bits:0,s:new Float64Array(sz),a:new Float64Array(sz),b:new Float64Array(sz),lo:new Int8Array(n).fill(99),hi:new Int8Array(n),ms:only>=0?new Float64Array(m*nz*2):null,tot:new Float64Array(nz*2),cw:new Int16Array(n+1),gt:new Int16Array(n+1)}}
+/* ms 밀리초쯤 계산하고 멈춘다. 다 끝났으면 true. 경기 결과는 한 번에 하나씩만 바꿔 가며(그레이 코드) 돈다 */
+function csStep(st,ms){const {S,n,nz,r,vs,wins,ra,rb,km,only,cw,gt}=st,W=S.W,GD=S.GD,H=S.H,Z=S.zones,t0=Date.now(),x0=only>=0?only:0,x1=only>=0?only+1:n;
+ while(st.i<st.N){const bits=st.bits;cw.fill(0);for(let p=0;p<n;p++)cw[wins[p]]++;for(let w=n,acc=0;w>=0;w--){gt[w]=acc;acc+=cw[w]}
+  for(let X=x0;X<x1;X++){const wx=wins[X],A=gt[wx],t=cw[wx],k=wx-W[X];let hiW,lo20,lo21;
+   if(t===1)hiW=lo20=lo21=A+1;
+   else if(t===2){let q=0;while(q===X||wins[q]!==wx)q++;let h=H[X][q];if(!h){const j=vs[X*n+q];h=j>=0&&(((bits>>j)&1)?ra[j]===X:rb[j]===X)?1:-1}hiW=lo20=lo21=A+1+(h<0?1:0)}
+   else{const rx=r[X],gW=GD[X]+k-2*(rx-k),g20=GD[X]+2*k-(rx-k),g21=GD[X]+k-(rx-k);let nb=0,a20=0,a21=0;
+    for(let p=0;p<n;p++){if(p===X||wins[p]!==wx)continue;const lo=GD[p]-2*r[p]+3*(wins[p]-W[p]),j=vs[X*n+p];
+     if(lo+r[p]>=gW)nb++;if(lo>g20)a20++;if((j>=0&&(((bits>>j)&1)?ra[j]===X:rb[j]===X)?lo+1:lo)>g21)a21++}
+    hiW=A+1+nb;lo20=A+1+a20;lo21=A+1+a21}
+   for(let zi=0;zi<nz;zi++){const c=Z[zi],ix=(X*nz+zi)*km+k,sv=hiW<=c,av=lo20<=c;if(sv)st.s[ix]++;if(av)st.a[ix]++;if(lo21<=c)st.b[ix]++;
+    if(st.ms&&(sv||av)){if(sv)st.tot[zi*2]++;if(av)st.tot[zi*2+1]++;for(let bb=bits;bb;bb&=bb-1){const o=((31-Math.clz32(bb&-bb))*nz+zi)*2;if(sv)st.ms[o]++;if(av)st.ms[o+1]++}}}
+   if(lo20<st.lo[X])st.lo[X]=lo20;if(hiW>st.hi[X])st.hi[X]=hiW}
+  st.i++;if(st.i<st.N){const i=st.i,j=31-Math.clz32(i&-i),bit=1<<j;if(st.bits&bit){st.bits^=bit;wins[ra[j]]--;wins[rb[j]]++}else{st.bits|=bit;wins[ra[j]]++;wins[rb[j]]--}}
+  if(!(st.i&1023)&&Date.now()-t0>=ms)break}
+ return st.i>=st.N}
+/* k=내 남은 경기 승수별 개수: t 전체, z[순위선].s 확정, .a 2:0 가정 가능, .b 2:1 가정 가능. ms[경기][순위선]={s1,a1,s0,a0}: 앞 선수가 이겼을 때(1)와 졌을 때(0) */
+function csOut(st){const {n,m,nz,r,km,only}=st,C=(a,b)=>{let v=1;for(let i=0;i<b;i++)v=v*(a-i)/(i+1);return Math.round(v)},pl=[];
+ for(let X=0;X<n;X++){if(only>=0&&X!==only){pl.push(null);continue}const t=[],z=[];for(let k=0;k<=r[X];k++)t.push(C(r[X],k)*2**(m-r[X]));
+  for(let zi=0;zi<nz;zi++){const o={s:[],a:[],b:[]},ix=(X*nz+zi)*km;for(let k=0;k<=r[X];k++){o.s.push(st.s[ix+k]);o.a.push(st.a[ix+k]);o.b.push(st.b[ix+k])}z.push(o)}
+  pl.push({r:r[X],lo:st.lo[X],hi:st.hi[X],t,z})}
+ let ms=null;if(st.ms){ms=[];for(let j=0;j<m;j++){const row=[];for(let zi=0;zi<nz;zi++){const s1=st.ms[(j*nz+zi)*2],a1=st.ms[(j*nz+zi)*2+1];row.push({s1,a1,s0:st.tot[zi*2]-s1,a0:st.tot[zi*2+1]-a1})}ms.push(row)}}
+ return {m,N:st.N,pl,ms}}
+/* 퍼센트: 0 과 100 은 정확히 그럴 때만, 그 사이는 1~99 */
+function csPct(c,t){return !t||c<=0?0:c>=t?100:Math.min(99,Math.max(1,Math.round(100*c/t)))}
+/*CS-ENGINE-END*/
+/* 경우의 수: 화면. 조별로 한 번 계산해 두고 기록이 바뀌면 다시 계산한다. 남은 경기가 CSMAX 보다 많으면 계산하지 않는다 */
+const CSB='<a class="csb" href="#cs"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.6 10 9 5M2.6 10 9 15M9 5l7.6-2.6M9 5l7.6 2.6M9 15l7.6-2.6M9 15l7.6 2.6"/><g fill="currentColor" stroke="none"><circle cx="2.6" cy="10" r="1.7"/><circle cx="17.2" cy="2.4" r="1.5"/><circle cx="17.2" cy="7.6" r="1.5"/><circle cx="17.2" cy="12.4" r="1.5"/><circle cx="17.2" cy="17.6" r="1.5"/></g></svg>경우의 수 보기<i></i></a>';
+const CSMAX=21,CS={},CSZ={ms:[[3,'선발권 1~3위'],[4,'4위 결정전']],ws:[[2,'선발권 1~2위'],[4,'순위전 3·4위']]},csZs=k=>CSZ[k]||[[EV[k].cut,'선발권']],CSF='<p class="note csf">다른 경기의 승패 조합을 같은 비중으로 센 비율입니다. 실력 차는 넣지 않았습니다. 득실 경쟁은 셋 이상이 동률이 되는 경우입니다.</p>';
+let csZ=0,csT=0,csD=0;
+const csP=(c,t)=>{const p=csPct(c,t);return p===1&&200*c<t?'1% 미만':p===99&&200*(t-c)<t?'99% 이상':p+'%'},ga=s=>{const c=s.charCodeAt(s.length-1)-0xAC00;return c>=0&&c<11172&&c%28?'이':'가'};
+function csSpec(g){const k=E.find(x=>x.g===g).k,X=WD[g]||[],act=N[g].map((_,i)=>i+1).filter(i=>!X.includes(i)),ix={},n=act.length,W=Array(n).fill(0),GD=Array(n).fill(0),H=act.map(()=>Array(n).fill(0)),rm=[];let sig=act.join()+'|';act.forEach((p,j)=>ix[p]=j);
+ for(let x=0;x<n;x++)for(let y=x+1;y<n;y++){const m=by[`${g}-${act[x]}-${act[y]}`];if(!m)continue;if(m.cnt){const tw=m.s>m.r;W[tw?y:x]++;GD[y]+=m.s-m.r;GD[x]-=m.s-m.r;H[y][x]=tw?1:-1;H[x][y]=tw?-1:1;sig+=m.s+''+m.r}else{rm.push(m);sig+='-'}}
+ rm.sort((p,q)=>(p.d+p.t).localeCompare(q.d+q.t)||p.c0-q.c0);
+ return {k,ix,sig,rm,S:{n,W,GD,H,rem:rm.map(m=>[ix[m.a],ix[m.b]]),zones:csZs(k).map(z=>z[0])}}}
+const csRun=(o,S,x,put)=>{if(!o.run)o.run=csNew(S,x);if(o.run.N<=65536){csStep(o.run,1e9);put(csOut(o.run));o.run=null}else if(!csT)csT=setTimeout(csTick,0)};
+function csGet(g){const sp=csSpec(g);let c=CS[g];if(!c||c.sig!==sp.sig)c=CS[g]={sig:sp.sig,sp,all:null,run:null,one:{}};if(sp.S.rem.length<=CSMAX&&!c.all)csRun(c,sp.S,-1,v=>c.all=v);return c}
+function csOne(g,i){const c=csGet(g),x=c.sp.ix[i];if(x===undefined||c.sp.S.rem.length>CSMAX)return null;const o=c.one[i]||(c.one[i]={res:null,run:null});if(!o.res)csRun(o,c.sp.S,x,v=>o.res=v);return o}
+/* 큰 조는 24ms 씩 끊어 계산한다. 경우의 수 화면을 떠나면 쉬고 돌아오면 이어서 하며, 계산 중에는 0.4초마다 진행률을 다시 그린다 */
+function csTick(){csT=0;let more=false,fin=false,used=false;for(const g in CS){const c=CS[g];for(const o of [c,...Object.values(c.one)]){if(!o.run)continue;if(used){more=true;continue}used=true;if(csStep(o.run,24)){const v=csOut(o.run);o.run=null;if(o===c)c.all=v;else o.res=v;fin=true}else more=true}}
+ const vis=sel||page==='cs';if(more&&vis)csT=setTimeout(csTick,0);if(vis&&(fin||(more&&Date.now()-csD>400))){csD=Date.now();draw()}}
+/* 한 줄 결론: t 선수 화면용, s 표에 넣는 짧은 말, e 확정이나 탈락이라 승수별 줄이 필요 없을 때 */
+function csV(P,zi,cut){const z=P.z[zi],r=P.r,zn=zi?`${cut}위 이내`:'선발권';
+ if(z.s.every((v,k)=>v===P.t[k]))return {t:zn+' 확정',s:'확정',c:'ok',e:1};
+ if(z.a.every(v=>!v))return {t:zi?`${cut}위 밖 확정`:'선발권 탈락',s:'탈락',c:'no',e:1};
+ const km=z.s.findIndex((v,k)=>k>0&&v===P.t[k]);if(km>0)return {t:`${km}승이면 자력 확정`,s:`${km}승이면 확정`,c:''};
+ if(z.s[r]>0){const p=csP(z.s[r],P.t[r]);return r?{t:`${r}승이면 ${p} 확정`,s:`${r}승이면 ${p}`,c:''}:{t:`다른 경기에 따라 ${p} 확정`,s:`다른 경기 ${p}`,c:''}}
+ if(z.a[r]>0)return {t:r?`${r}승을 해도 득실 경쟁`:'다른 경기와 득실에 따라',s:'득실 경쟁',c:''};
+ return {t:'다른 경기에 따라',s:'다른 경기에 따라',c:''}}
+function cs(g,i){const c=csGet(g),sp=c.sp,x=sp.ix[i],m=sp.S.rem.length;if(x===undefined||!m)return'';
+ const zs=csZs(sp.k),zi=Math.min(csZ,zs.length-1),mine=sp.rm.filter(q=>q.a===i||q.b===i).length;let h=sh('경우의 수',`남은 ${mine}경기`);
+ if(m>CSMAX)return h+`<p class="note">이 종목은 남은 경기가 ${m}경기라 아직 계산하지 않습니다. ${CSMAX}경기 이하가 되면 표시합니다.</p>`;
+ if(zs.length>1)h+=`<div class="lg" data-k="csz">${zs.map((z,j)=>`<button data-csz="${j}" aria-pressed="${j===zi}"${j===zi?' class="sel"':''}>${z[1]}</button>`).join('')}</div>`;
+ if(!c.all)return h+`<p class="note">계산 중입니다. ${Math.floor(100*c.run.i/c.run.N)}%</p>`;
+ const P=c.all.pl[x],z=P.z[zi],r=P.r,v=csV(P,zi,zs[zi][0]);
+ h+=`<div class="cs"><div class="cs-top"><b>${v.t}</b><small>${P.lo===P.hi?`최종 ${P.lo}위`:`최종 ${P.lo}~${P.hi}위`}</small></div>`;
+ if(v.e)return h+`<p class="cs-say">${v.c==='ok'?'남은 경기 결과와 상관없이 확정입니다.':'남은 경기를 모두 이겨도 들 수 없습니다.'}</p></div>`+CSF;
+ h+='<div class="cs-rows">';
+ for(let k=r;k>=0;k--){const t=P.t[k],s=z.s[k],a=z.a[k],d=a-s,d1=z.b[k]-s,pd=csPct(d,t),p1=csPct(d1,t);
+  h+=`<span class="k">${r?k===r?k+'승':k?`${k}승 ${r-k}패`:r+'패':'다른 경기'}</span><span class="bar"><i class="in" style="width:${+(100*s/t).toFixed(1)}%"></i><i class="tie" style="width:${+(100*d/t).toFixed(1)}%"></i></span><span class="v${s?'':' out'}">${s===t?'확정':a?`확정 ${csP(s,t)}`:'탈락'}</span><span class="d">${d>0?`득실 경쟁 ${csP(d,t)}`+(k?d1<=0?' · <b>2:0 승이어야 가능</b>':p1<pd?` · <b>2:1 승이면 ${csP(d1,t)}</b>`:'':''):''}</span>`}
+ h+='</div>';
+ const o=csOne(g,i);if(o&&o.res){const half=c.all.N/2,td=today(),tm=days[days.indexOf(td)+1],L=[];
+  sp.rm.forEach((q,j)=>{if(q.a===i||q.b===i)return;const e=o.res.ms[j][zi],df=e.s1+e.a1-e.s0-e.a0;if(100*Math.abs(df)>=6*half)L.push([Math.abs(df),j,df>0?q.bot:q.top,df>0?q.top:q.bot,q])});
+  L.sort((p,q)=>q[0]-p[0]||p[1]-q[1]);if(L.length)h+=`<div class="cs-key"><h4>이렇게 되면 유리합니다</h4><ul>${L.slice(0,3).map(([,,w,l,q])=>`<li><span><b>${w}</b>${ga(w)} ${l}에게 승</span> <small>${q.d===td?'오늘':q.d===tm?'내일':+q.d.slice(3)+'일'} ${q.t}</small></li>`).join('')}</ul></div>`}else if(o)h+='<div class="cs-key"><h4>유리한 결과를 계산 중입니다.</h4></div>';
+ return h+'</div>'+CSF}
+/* 경우의 수 보기: 종목별로 모든 선수의 한 줄 결론. 리그가 끝난 조는 실제 순위로 적는다 */
+function csTable(g,e){const c=csGet(g),sp=c.sp,m=sp.S.rem.length,zn=csZs(sp.k)[0],R=rank(g).filter(p=>!p.wd);let h=`<h3>${g.length>2?g[2]+'조':'풀리그'} <small>남은 ${m}경기</small></h3>`;
+ if(m>CSMAX)return h+`<p class="note">이 종목은 남은 경기가 ${m}경기라 아직 계산하지 않습니다. ${CSMAX}경기 이하가 되면 표시합니다.</p>`;
+ if(m&&!c.all)return h+`<p class="note">계산 중입니다. ${Math.floor(100*c.run.i/c.run.N)}%</p>`;
+ return h+`<div class="tb"><table class="st ad cv"><thead><tr><th>랭킹</th><th>선수</th><th>승</th><th>패</th><th>선발권</th></tr></thead><tbody>${R.map(p=>{const v=m?csV(c.all.pl[sp.ix[p.i]],0,zn[0]):p.rk<=zn[0]?{s:'확정',c:'ok'}:{s:'탈락',c:'no'};return `<tr class="${p.rk<=e.cut?'in':''}"><td>${p.rk}</td><td><button data-e="${g}|${p.i}">${p.n}<small>${p.o}</small></button></td><td>${p.w}</td><td>${p.l}</td><td class="vv ${v.c}">${v.s}</td></tr>`}).join('')}</tbody></table></div>`}
+function csPage(){const e=EV[ev];return `<div class="pp">${CL}<h2>경우의 수</h2><p class="org">선수를 누르면 자세히 볼 수 있습니다. 남은 경기의 승패를 모두 따져본 결과입니다.</p><div class="lg" data-k="ev">${Object.entries(EV).map(([k,v])=>`<button data-ev="${k}" aria-pressed="${k===ev}"${k===ev?' class="sel"':''}>${v.t}</button>`).join('')}</div>${e.g.map(g=>csTable(g,e)).join('')}${CSF}</div>`}
 function panel(g,i){const p=N[g][i-1],R=rank(g),pos=R.findIndex(x=>x.i===i),r=R[pos],e=EV[E.find(x=>x.g===g).k],ms=M.filter(m=>m.g===g&&(m.a===i||m.b===i));
  const lc=courts().find(c=>!c.end&&(z(c.a)===z(p[0])||z(c.b)===z(p[0]))),done=ms.filter(m=>m.cnt).reverse(),rest=ms.filter(m=>!m.cnt&&!(lc&&lc.m===m)),card=m=>mCard(m,{me:i,date:1});
  return `<div class="pp"><button class="cl" data-x="1">닫기</button><h2>${p[0]}</h2><p class="org">${p[1]}</p>
 <div class="hl"><em>${r.wd?'-':r.rk}<small>${r.wd?'':'위'}</small></em><div>${e.h}${g.length>2?' '+g[2]+'조':''}<small>${r.wd?'기권':r.rk<=e.cut?'현재 선발권 안':'현재 선발권 밖'}, ${R.length}${g.includes('복')?'조':'명'} 중</small></div><strong>${r.w}승 ${r.l}패<small class="wr">승률 ${r.w+r.l?Math.round(100*r.w/(r.w+r.l))+'%':'-'}</small><small>득 ${r.gw}, 실 ${r.gl}, 승점 ${sg(r.gd)}</small></strong></div>
-${lc?sh('지금 경기 중')+liveCard(lc,p[0]):rest[0]?sh('다음 경기')+card(rest[0]):sh('다음 경기')+'<p class="note">남은 경기가 없습니다.</p>'}
+${r.wd?'':cs(g,i)}${lc?sh('지금 경기 중')+liveCard(lc,p[0]):rest[0]?sh('다음 경기')+card(rest[0]):sh('다음 경기')+'<p class="note">남은 경기가 없습니다.</p>'}
 ${sh('지금까지 경기',done.length+'경기')}${done.length?list(done.map(card)):'<p class="note">아직 끝난 경기가 없습니다.</p>'}
 ${rest.length>(lc?0:1)?sh('남은 경기',(rest.length-(lc?0:1))+'경기')+list(rest.slice(lc?0:1).map(card)):''}</div>`}
 function found(){const k=z(q),r=E.filter(e=>z(e.n).includes(k)||z(e.o).includes(k));if(r.length===1)return panel(r[0].g,r[0].i);
@@ -328,16 +412,16 @@ document.addEventListener('pointerdown',e=>{const bar=e.target.closest?.('.lg'),
   LP[bar.dataset.k]={x:px,w:parseFloat(l.style.width)||0};let best=its[0],bd=1e9;const x=px+LP[bar.dataset.k].w/2;for(const it of its){const d=Math.abs(it.offsetLeft+it.offsetWidth/2-x);if(d<bd){bd=d;best=it}}
   if(v.type==='pointerup'&&!best.classList.contains('sel'))best.click();if(pend){pend=false}draw()};
  addEventListener('pointermove',mv);addEventListener('pointerup',end);addEventListener('pointercancel',end)});
-function draw(){if(dragging){pend=true;return}if(adminOk&&location.hash==='#admin'&&document.activeElement?.matches?.('#ed input'))return;const h=location.hash.slice(1);page=['info','draw','sheet','admin'].includes(h)?h:'';if(!page){if(EV[h]){view='table';ev=h}else view=h==='today'?'today':'live'}$('docs').style.display=!page&&view==='today'?'':'none';
+function draw(){if(dragging){pend=true;return}if(adminOk&&location.hash==='#admin'&&document.activeElement?.matches?.('#ed input'))return;const h=location.hash.slice(1);page=['info','draw','sheet','admin','cs'].includes(h)?h:'';if(!page){if(EV[h]){view='table';ev=h}else view=h==='today'?'today':'live'}$('docs').style.display=!page&&view==='today'?'':'none';
  const nv=$('nav');if(!nv.children.length)nv.innerHTML=['라이브','일정','랭킹'].map((t,i)=>`<a>${i?t:`<span>${t}<i class="rec" aria-hidden="true"></i></span>`}</a>`).join('');air();
  nv.querySelectorAll('a').forEach((x,i)=>{const on=['live','today','table'][i]===view;x.href='#'+['live','today',ev][i];x.classList.toggle('sel',on);on?x.setAttribute('aria-current','page'):x.removeAttribute('aria-current')});
  $('stamp').textContent=`${M.length}경기 중 ${M.filter(m=>m.cnt).length}경기 종료. `+(at?new Date(at).toLocaleString('ko-KR',{timeZone:'Asia/Seoul',month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'})+' 업데이트':BASE_AT);
- const x=$('days')?.scrollLeft;$('app').innerHTML=(demo?'<div class="demo"><span>모의 점수입니다. 실제 경기와 무관하며 이 기기에서만 보입니다.</span><button class="go" data-demo="0">끝내기</button></div>':'')+(sel?panel(sel.g,sel.i):q?found():page==='info'?info():page==='draw'?drawPage():page==='sheet'?sheet():page==='admin'?admin():view==='live'?fav()+home():view==='today'?sched():tables());{const d=$('days'),b=d?.querySelector('[aria-pressed="true"]');if(!d)dayC='';else if(b&&dayC!==day){const t=Math.max(0,b.offsetLeft-(d.clientWidth-b.offsetWidth)/2);if(dayC){d.scrollLeft=x||0;d.scrollTo({left:t,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else d.scrollLeft=t;dayC=day}else if(x)d.scrollLeft=x}fit();document.querySelectorAll('.lg').forEach(lens)}
+ const x=$('days')?.scrollLeft;$('app').innerHTML=(demo?'<div class="demo"><span>모의 점수입니다. 실제 경기와 무관하며 이 기기에서만 보입니다.</span><button class="go" data-demo="0">끝내기</button></div>':'')+(sel?panel(sel.g,sel.i):q?found():page==='info'?info():page==='draw'?drawPage():page==='sheet'?sheet():page==='admin'?admin():page==='cs'?csPage():view==='live'?CSB+home():view==='today'?sched():tables());{const d=$('days'),b=d?.querySelector('[aria-pressed="true"]');if(!d)dayC='';else if(b&&dayC!==day){const t=Math.max(0,b.offsetLeft-(d.clientWidth-b.offsetWidth)/2);if(dayC){d.scrollLeft=x||0;d.scrollTo({left:t,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}else d.scrollLeft=t;dayC=day}else if(x)d.scrollLeft=x}fit();document.querySelectorAll('.lg').forEach(lens)}
 const glide=()=>{const t=document.querySelector('.lg[data-k="ev"]'),tb=document.querySelector('.tabs');if(!t||!tb)return;const y0=scrollY,d=Math.min(t.getBoundingClientRect().top-(tb.offsetHeight+16),document.documentElement.scrollHeight-innerHeight-y0);if(d<4)return;const to=y=>scrollTo({top:y,behavior:'instant'});if(matchMedia('(prefers-reduced-motion:reduce)').matches){to(y0+d);return}const T=1100,c1=.9,c3=c1+1,t0=performance.now();let stop=false;const off=()=>{stop=true};addEventListener('touchstart',off,{once:true,passive:true});addEventListener('wheel',off,{once:true,passive:true});const step=n=>{if(stop)return;const p=Math.min(1,Math.max(0,(n-t0)/T)),e=1+c3*Math.pow(p-1,3)+c1*Math.pow(p-1,2);to(y0+d*e);if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)};
 const up=()=>scrollTo(0,Math.min(scrollY,Math.max(0,$('app').getBoundingClientRect().top+scrollY-80)));
 $('app').addEventListener('click',e=>{const d=e.target.closest('[data-d]'),p=e.target.closest('[data-e]');
- if(d){day=d.dataset.d;draw()}else if(e.target.closest('[data-ev]')){ev=e.target.closest('[data-ev]').dataset.ev;draw();if(!page&&view==='live'&&!sel&&!q)glide()}else if(e.target.closest('[data-refav]'))refav();else if(e.target.closest('[data-favoff]')){me.fo=1;keep();draw()}else if(e.target.closest('[data-favon]')){delete me.fo;keep();draw()}else if(p){const[g,i]=p.dataset.e.split('|');sel={g,i:+i};seen(g,+i);draw();up()}else if(e.target.closest('[data-demo]'))demoStop();else if(e.target.closest('[data-reload]'))loadWho();else if(e.target.closest('[data-exme]')){if(me&&!me.ex){me.ex=1;keep();(async()=>{try{await db.doc('who/'+me.id).delete()}catch(e){}loadWho()})()}}else if(e.target.closest('[data-esave]'))edSave();else if(e.target.closest('[data-edel]')){const k=e.target.closest('[data-edel]').dataset.edel,n={...ED};delete n[k];edV=null;edPut(n,EDW,'수정을 지웠습니다.')}else if(e.target.closest('[data-wdadd]')){const w=JSON.parse(JSON.stringify(WD)),a=w[wdG]||(w[wdG]=[]);if(a.includes(+wdI)){edMsg='이미 기권으로 지정된 선수입니다.';draw()}else{a.push(+wdI);edV=null;edPut(ED,w,'기권으로 지정했습니다.')}}else if(e.target.closest('[data-wddel]')){const[g,i]=e.target.closest('[data-wddel]').dataset.wddel.split('|'),w=JSON.parse(JSON.stringify(WD));w[g]=(w[g]||[]).filter(x=>x!==+i);edV=null;edPut(ED,w,'기권을 해제했습니다.')}else if(e.target.closest('[data-regate]'))regate();else if(e.target.closest('[data-back]')){location.hash=view==='table'?ev:view}else if(e.target.closest('[data-x]')){sel=null;q='';$('q').value='';draw();if(!page)up()}});
-$('app').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList?.contains('fv')){e.preventDefault();e.target.click()}});
+ if(d){day=d.dataset.d;draw()}else if(e.target.closest('[data-ev]')){ev=e.target.closest('[data-ev]').dataset.ev;draw();if(!page&&view==='live'&&!sel&&!q)glide()}else if(p){const[g,i]=p.dataset.e.split('|');sel={g,i:+i};seen(g,+i);draw();up()}else if(e.target.closest('[data-demo]'))demoStop();else if(e.target.closest('[data-reload]'))loadWho();else if(e.target.closest('[data-exme]')){if(me&&!me.ex){me.ex=1;keep();(async()=>{try{await db.doc('who/'+me.id).delete()}catch(e){}loadWho()})()}}else if(e.target.closest('[data-esave]'))edSave();else if(e.target.closest('[data-edel]')){const k=e.target.closest('[data-edel]').dataset.edel,n={...ED};delete n[k];edV=null;edPut(n,EDW,'수정을 지웠습니다.')}else if(e.target.closest('[data-wdadd]')){const w=JSON.parse(JSON.stringify(WD)),a=w[wdG]||(w[wdG]=[]);if(a.includes(+wdI)){edMsg='이미 기권으로 지정된 선수입니다.';draw()}else{a.push(+wdI);edV=null;edPut(ED,w,'기권으로 지정했습니다.')}}else if(e.target.closest('[data-wddel]')){const[g,i]=e.target.closest('[data-wddel]').dataset.wddel.split('|'),w=JSON.parse(JSON.stringify(WD));w[g]=(w[g]||[]).filter(x=>x!==+i);edV=null;edPut(ED,w,'기권을 해제했습니다.')}else if(e.target.closest('[data-regate]'))regate();else if(e.target.closest('[data-back]')){location.hash=view==='table'?ev:view}else if(e.target.closest('[data-x]')){sel=null;q='';$('q').value='';draw();if(!page)up()}});
+$('app').addEventListener('click',e=>{const b=e.target.closest('[data-csz]');if(b){csZ=+b.dataset.csz;draw()}});
 $('nav').addEventListener('click',()=>{if(sel||q){sel=null;q='';$('q').value='';draw()}});
 $('q').addEventListener('input',e=>{q=e.target.value.trim();sel=null;draw()});
 $('app').addEventListener('input',e=>{const t=e.target.dataset?.es;if(t&&edV){const[i,j]=t.split('|');edV.s[i][j]=e.target.value.replace(/\D/g,'')}});
