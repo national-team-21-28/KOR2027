@@ -294,11 +294,9 @@ function rank(g,bf){const X=WD[g]||[],S=N[g].map((p,i)=>({i:i+1,n:p[0],o:p[1],w:
  const h=(x,y)=>{const m=by[`${g}-${Math.min(x.i,y.i)}-${Math.max(x.i,y.i)}`];if(!m||!m.cnt||(bf&&m.d>=bf))return 0;const hi=m.s>m.r;return (x.i>y.i)===hi?-1:1};
  const f=(x,y)=>y.gd-x.gd||y.pd-x.pd,G={};S.forEach(s=>s.wd||(G[s.w+'_'+s.l]??=[]).push(s));
  let R=Object.values(G).sort((x,y)=>y[0].w-x[0].w||x[0].l-y[0].l).flatMap(z=>z.length===2?z.sort((x,y)=>h(x,y)||f(x,y)):z.sort((x,y)=>f(x,y)||h(x,y)));
- /* 승패가 같고 맞대결이 아직 없으면 같은 등수 */
- R.forEach((s,j)=>{const p=R[j-1];s.rk=s.rk2=p&&p.w===s.w&&p.l===s.l&&!h(p,s)?p.rk:j+1});
- /* 협회 리그표가 지금 승패와 같은 상태면 협회 순위를 그대로 쓴다 */
- const a=!bf&&AR[g];if(a&&a.length===S.length&&R.every(s=>{const v=a[s.i-1];return v&&v[0]===s.w&&v[1]===s.l&&v[2]>0})){R.forEach(s=>s.rk=a[s.i-1][2]);R=R.map((s,j)=>[s,j]).sort((x,y)=>x[0].rk-y[0].rk||x[1]-y[1]).map(x=>x[0]);R.off=1}
- const W=S.filter(s=>s.wd),o=R.off;R=R.concat(W);if(o)R.off=1;return R}
+ /* 같은 등수는 승패, 게임 득실, 점수 득실이 모두 같고 맞대결도 아직 없을 때만. 협회 리그표의 순위 숫자는 쓰지 않는다(공동 순위와 빠진 등수가 섞여 있다) */
+ R.forEach((s,j)=>{const p=R[j-1];s.rk=s.rk2=p&&p.w===s.w&&p.l===s.l&&p.gd===s.gd&&p.pd===s.pd&&!h(p,s)?p.rk:j+1});
+ return R.concat(S.filter(s=>s.wd))}
 
 const sg=n=>(n>0?'+':'')+n;
 function table(g,cut){const X=WD[g]||[],ds=[...new Set(M.filter(m=>m.g===g&&m.cnt&&!X.includes(m.a)&&!X.includes(m.b)).map(m=>m.d))].sort(),mv={};if(ds.length>1)rank(g,ds[ds.length-1]).forEach(p=>{if(!p.wd)mv[p.i]=p.rk2});return `<h3>${g.length>2?g[2]+'조':'풀리그'} 랭킹</h3><div class="tb"><table class="st"><thead><tr><th>랭킹</th><th>선수</th><th class="mvc">등락</th><th>승</th><th>패</th><th>득</th><th>실</th><th>승점</th></tr></thead><tbody>${rank(g).map(p=>{const d=p.wd||!(p.i in mv)?0:mv[p.i]-p.rk2;return `<tr class="${!p.wd&&p.rk<=cut?'in':''}"><td>${p.wd?'-':p.rk}</td><td><button data-e="${g}|${p.i}">${p.n}<small>${p.o}${p.wd?' · 기권':''}</small></button></td><td class="mvc">${d?`<i class="mv ${d>0?'up':'dn'}">${d>0?'▲+'+d:'▼'+d}</i>`:''}</td><td>${p.w}</td><td>${p.l}</td><td>${p.gw}</td><td>${p.gl}</td><td>${sg(p.gd)}</td></tr>`}).join('')}</tbody></table></div>`}
